@@ -1,127 +1,194 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="tr">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Hocus Pocus offers tarot, coffee cup, Katina and dream interpretations in English, Turkish and Hindi." />
-  <meta name="theme-color" content="#12051f" />
-  <title>Hocus Pocus | Tarot Readings</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f0fa">
+  <meta name="description" content="Kahve, Tarot, Katina ve rüya yorumlarıyla kendine yeni bir bakış açısı. Hocus Pocus dünyasını keşfet.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Hocus Pocus — Kendine açılan yeni bir dünya">
+  <meta property="og:description" content="Kahve, Tarot, Katina ve rüya yorumları. Kendine küçük bir mola.">
+  <meta property="og:image" content="https://hocuspocusapp.com/assets/hero-world.webp">
+  <link rel="canonical" href="https://hocuspocusapp.com/">
+  <title>Hocus Pocus | Kendine açılan yeni bir dünya</title>
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+  <script src="theme.js"></script>
+  <link rel="stylesheet" href="styles.css?v=5">
 </head>
-<body>
-  <div class="stars" aria-hidden="true"></div>
-
+<body id="top">
+  <a class="skip-link" href="#main" data-i18n="skipLink">İçeriğe geç</a>
+  <svg class="svg-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="icon-spark" viewBox="0 0 32 32"><path d="M16 1c0 10-5 15-15 15 10 0 15 5 15 15 0-10 5-15 15-15C21 16 16 11 16 1Z" fill="currentColor"/></symbol>
+    <symbol id="icon-sun" viewBox="0 0 32 32"><circle cx="16" cy="16" r="6"/><path d="M16 1v5m0 20v5M1 16h5m20 0h5M5.4 5.4l3.5 3.5m14.2 14.2 3.5 3.5M5.4 26.6l3.5-3.5M23.1 8.9l3.5-3.5"/></symbol>
+    <symbol id="icon-moon" viewBox="0 0 32 32"><path d="M27 20.7A12.8 12.8 0 0 1 11.3 5 12.8 12.8 0 1 0 27 20.7Z"/><path d="M24 3v8m-4-4h8"/></symbol>
+    <symbol id="icon-leaf" viewBox="0 0 32 32"><path d="M6 27C2 14 8 6 27 4c0 18-8 24-21 23Zm0 0L21 11"/></symbol>
+    <symbol id="icon-globe" viewBox="0 0 32 32"><circle cx="16" cy="16" r="13"/><ellipse cx="16" cy="16" rx="6" ry="13"/><path d="M3 16h26M6 8h20M6 24h20"/></symbol>
+    <symbol id="icon-play" viewBox="0 0 24 24"><path d="M4.3 2.8 14 12l-9.7 9.2c-.2-.3-.3-.7-.3-1.2V4c0-.5.1-.9.3-1.2Z" fill="currentColor"/><path d="m5.7 2 11.4 6.5-2.3 2.2L5.7 2Zm11.4 13.5L5.7 22l9.1-8.7 2.3 2.2Zm1.4-6.2 2.7 1.5c.9.5.9 1.9 0 2.4l-2.7 1.5-2.8-2.7 2.8-2.7Z" fill="currentColor"/></symbol>
+    <symbol id="icon-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="icon-pause" viewBox="0 0 24 24"><path d="M9 6v12M15 6v12"/></symbol>
+    <symbol id="icon-resume" viewBox="0 0 24 24"><path d="m8 5 11 7-11 7Z"/></symbol>
+    <symbol id="icon-apple" viewBox="0 0 24 24"><path d="M16.6 2.1c.1 1.2-.4 2.4-1.1 3.3-.8.9-2 1.5-3.1 1.4-.2-1.2.4-2.4 1.1-3.2.8-.9 2.1-1.5 3.1-1.5ZM19.5 18c-.6 1.2-.9 1.7-1.7 2.8-1 1.3-2.3 3-3.9 3-1.4 0-1.8-.9-3.6-.9-1.7 0-2.2.9-3.6.9-1.5 0-2.7-1.5-3.7-2.8C.2 17.1-.2 11.5 1.6 8.7c1.3-2 3.3-3.1 5.2-3.1 1.6 0 2.6.9 3.9.9 1.2 0 2-.9 3.9-.9 1.5 0 3 .8 4.2 2.1-3.7 2-3.1 7.3.7 8.8Z" transform="translate(3 0) scale(.8)" fill="currentColor"/></symbol>
+    <symbol id="icon-arrow" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12"/></symbol>
+    <symbol id="icon-check" viewBox="0 0 24 24"><path d="m5 12 4.5 4.5L19 7"/></symbol>
+    <symbol id="icon-phone" viewBox="0 0 32 32"><rect x="8" y="2" width="16" height="28" rx="4"/><path d="M13 6h6M14 26h4"/></symbol>
+    <symbol id="icon-coffee" viewBox="0 0 32 32"><path d="M4 10h18v8a9 9 0 0 1-18 0v-8ZM22 11h3a4 4 0 0 1 0 8h-3M3 29h22M8 2v4M14 1v5"/></symbol>
+    <symbol id="icon-book" viewBox="0 0 32 32"><path d="M16 8c-4-3-8-3-13-2v22c5-1 9-1 13 2 4-3 8-3 13-2V6c-5-1-9-1-13 2ZM16 8v22"/></symbol>
+    <symbol id="icon-audio" viewBox="0 0 32 32"><path d="m4 12 6 0 7-6v20l-7-6H4ZM22 10c3 3 3 9 0 12M26 6c6 6 6 14 0 20"/></symbol>
+    <symbol id="icon-credit" viewBox="0 0 32 32"><circle cx="14" cy="15" r="11"/><path d="M13 8v14M17 10h-5a3 3 0 0 0 0 6h3a3 3 0 0 1 0 6h-5M25 6a12 12 0 0 1 0 20"/></symbol>
+    <symbol id="icon-home" viewBox="0 0 32 32"><path d="m3 14 13-11 13 11M7 11v18h7V19h5v10h7V11"/></symbol>
+    <symbol id="icon-chat" viewBox="0 0 32 32"><path d="M27 15a12 12 0 0 1-17 11l-7 3 2-8A12 12 0 1 1 27 15Z"/><path d="M10 11h12M10 16h8"/></symbol>
+    <symbol id="icon-user" viewBox="0 0 32 32"><circle cx="16" cy="9" r="6"/><path d="M4 29v-3c0-12 24-12 24 0v3"/></symbol>
+  </svg>
   <header class="site-header">
-    <a class="brand" href="#home" aria-label="Hocus Pocus home">
-      <img src="assets/hocus-pocus-logo.webp" alt="Hocus Pocus logo" />
-      <span>Hocus Pocus</span>
-    </a>
-
-    <nav class="nav-links" aria-label="Primary navigation">
-      <a href="#features" data-i18n="navFeatures">Features</a>
-      <a href="#about" data-i18n="navAbout">About</a>
-      <a href="#support" data-i18n="navSupport">Support</a>
-    </nav>
-
-    <div class="language-switcher" aria-label="Language selector">
-      <button class="lang-btn active" data-lang="en">EN</button>
-      <button class="lang-btn" data-lang="tr">TR</button>
-      <button class="lang-btn" data-lang="hi">हिं</button>
+    <div class="header-inner container">
+      <a class="brand" href="#top" aria-label="Hocus Pocus">
+        <img src="assets/hp-logo.webp" width="62" height="62" alt="" class="brand-icon">
+        <span class="brand-wordmark">Hocus Pocus<span class="brand-dot">.</span></span>
+      </a>
+      <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+        <p class="menu-eyebrow" data-i18n="menuEyebrow">KENDİ DÜNYANA AÇIL</p>
+        <a href="#discover" data-nav-section><svg class="line-icon" aria-hidden="true"><use href="#icon-spark"/></svg><span><span data-i18n="navExplore">Deneyimler</span><small data-i18n="navDiscoverHint">Sana yakın gelen dünyayı bul</small></span></a>
+        <a href="#app-experience" data-nav-section><svg class="line-icon" aria-hidden="true"><use href="#icon-phone"/></svg><span><span data-i18n="navApp">Uygulama</span><small data-i18n="navAppHint">Sana ait dünyayı yakından tanı</small></span></a>
+        <a href="#premium" data-nav-section><svg class="line-icon" aria-hidden="true"><use href="#icon-spark"/></svg><span><span data-i18n="navPremium">Premium</span><small data-i18n="navPremiumHint">Astral ayrıcalıklarını keşfet</small></span></a>
+        <a href="#faq" data-nav-section><svg class="line-icon" aria-hidden="true"><use href="#icon-plus"/></svg><span><span data-i18n="navFaq">Merak edilenler</span><small data-i18n="navFaqHint">Aklındaki sorulara yanıtlar</small></span></a>
+        <div class="menu-footer"><p data-i18n="menuFooter">Merak et. Hisset. Keşfet.</p><a class="button" href="https://play.google.com/store/apps/details?id=com.hocus_pocus.app" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#icon-play"/></svg><span data-i18n="googlePlay">Google Play’de keşfet</span></a></div>
+      </nav>
+      <div class="header-actions">
+        <div class="language-wrap">
+          <svg class="language-icon line-icon" aria-hidden="true"><use href="#icon-globe"/></svg>
+          <select id="language" aria-label="Dil seçimi" data-i18n-aria="languageLabel">
+            <option value="tr" lang="tr">TR</option>
+            <option value="en" lang="en">EN</option>
+            <option value="hi" lang="hi">हिं</option>
+          </select>
+          <svg class="select-chevron" viewBox="0 0 12 8" aria-hidden="true"><path d="m1 1 5 5 5-5"/></svg>
+        </div>
+        <button class="theme-toggle" type="button" aria-label="Karanlık moda geç"><svg class="line-icon moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.2A8.2 8.2 0 0 1 9.8 4a8.2 8.2 0 1 0 10.2 10.2Z"/></svg><svg class="line-icon sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M18.7 5.3l-1.4 1.4M6.7 17.3l-1.4 1.4"/></svg></button>
+        <a class="button button-small header-download" href="#download" data-i18n="navDownload">Uygulamayı keşfet</a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menüyü aç"><span></span><span></span></button>
+      </div>
     </div>
   </header>
-
-  <main>
-    <section class="hero" id="home">
-      <div class="hero-content">
-        <span class="eyebrow" data-i18n="eyebrow">Your daily mystical companion</span>
-        <h1 data-i18n="heroTitle">Discover the messages hidden in your intuition.</h1>
-        <p data-i18n="heroText">
-          Explore tarot, coffee cup, Katina and dream interpretations in one elegant experience.
-        </p>
-        <div class="hero-actions">
-          <a class="primary-btn" href="https://play.google.com/store/apps/details?id=com.hocus_pocus.app" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.4 2.7c-.3.4-.4.9-.4 1.5v15.6c0 .6.1 1.1.4 1.5l9.1-9.3-9.1-9.3Zm10.4 10.6-2.3-2.3 2.3-2.3 3 1.7c.9.5.9 1.3 0 1.8l-3 1.1Zm-3.5-3.4L4.6 4.1l8 4.5-2.3 1.3Zm0 4.2 2.3 1.3-8 4.5 5.7-5.8Z"/></svg>
-            <span data-i18n="googlePlay">Get it on Google Play</span>
-          </a>
-          <a class="secondary-btn" href="#features" data-i18n="explore">Explore features</a>
-        </div>
-      </div>
-
-      <div class="hero-visual">
-        <div class="glow-ring"></div>
-        <img src="assets/hocus-pocus-logo.webp" alt="Hocus Pocus application icon" />
-      </div>
-    </section>
-
-    <section class="section" id="features">
-      <div class="section-heading">
-        <span class="eyebrow" data-i18n="featuresEyebrow">Four paths, one experience</span>
-        <h2 data-i18n="featuresTitle">Choose the reading that speaks to you.</h2>
-      </div>
-
-      <div class="cards">
-        <article class="feature-card">
-          <div class="feature-icon">✦</div>
-          <h3 data-i18n="tarotTitle">Tarot</h3>
-          <p data-i18n="tarotText">Reflect on your questions through symbolic cards and intuitive guidance.</p>
-        </article>
-        <article class="feature-card">
-          <div class="feature-icon">☕</div>
-          <h3 data-i18n="coffeeTitle">Coffee Cup</h3>
-          <p data-i18n="coffeeText">Explore shapes and symbols inspired by the patterns in your cup.</p>
-        </article>
-        <article class="feature-card">
-          <div class="feature-icon">☾</div>
-          <h3 data-i18n="katinaTitle">Katina</h3>
-          <p data-i18n="katinaText">Discover emotional themes, relationships and the energies around you.</p>
-        </article>
-        <article class="feature-card">
-          <div class="feature-icon">✧</div>
-          <h3 data-i18n="dreamTitle">Dreams</h3>
-          <p data-i18n="dreamText">Look deeper into the symbols, emotions and stories within your dreams.</p>
-        </article>
-      </div>
-    </section>
-
-    <section class="section about" id="about">
-      <div>
-        <span class="eyebrow" data-i18n="aboutEyebrow">Designed for everyday discovery</span>
-        <h2 data-i18n="aboutTitle">A calm and inspiring space for personal reflection.</h2>
-      </div>
-      <p data-i18n="aboutText">
-        Hocus Pocus brings different interpretation styles together in a simple, multilingual mobile experience. Enjoy daily access, earn credits by watching eligible ads and continue exploring whenever inspiration finds you.
-      </p>
-    </section>
-
-    <section class="section support" id="support">
-      <div class="support-panel">
-        <span class="eyebrow" data-i18n="supportEyebrow">Support and legal</span>
-        <h2 data-i18n="supportTitle">We are here when you need us.</h2>
-        <p data-i18n="supportText">For support, privacy questions or account deletion requests, use the links below.</p>
-        <div class="support-links">
-          <a href="mailto:business@experlize.net">business@experlize.net</a>
-          <a href="privacy.html" data-i18n="privacy">Privacy Policy</a>
-          <a href="delete-account.html" data-i18n="deleteAccount">Delete Account</a>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer>
-    <div>
-      <strong>Hocus Pocus</strong>
-      <span>© 2026 Experlize LTD</span>
+  <main id="main">
+<section class="hero-world" aria-labelledby="hero-title">
+ <picture class="hero-backdrop"><source media="(max-width:760px)" srcset="assets/hero-world-mobile.webp"><img src="assets/hero-world.webp" width="1536" height="1024" alt="Işıkla dolu lavanta bir dünyada altın yörüngeler, cam küre, kartlar ve kahve" data-i18n-alt="heroImageAlt" fetchpriority="high" decoding="async"></picture>
+ <div class="hero-lightwash" aria-hidden="true"></div>
+ <div class="hero-content container"><div class="hero-copy">
+  <p class="eyebrow"><span class="gold-rule"></span><span data-i18n="heroEyebrow">HER GÜNE BİRAZ SİHİR</span></p>
+  <h1 id="hero-title"><span data-i18n="heroTitle">Biraz sihir.</span><em data-i18n="heroTitleEnd">Tamamen sen.</em></h1>
+  <p class="hero-description" data-i18n="heroDescription">Kahvenin izlerinden rüyalarının hikâyesine. Kendine ayırdığın küçük anlar, sana özel bir dünyada buluşuyor.</p>
+  <div class="hero-actions"><a class="button" href="#app-experience"><svg aria-hidden="true"><use href="#icon-spark"/></svg><span data-i18n="heroPrimary">Uygulamayı tanı</span></a><a class="button button-glass" href="https://play.google.com/store/apps/details?id=com.hocus_pocus.app" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#icon-play"/></svg><span class="play-label-long" data-i18n="googlePlay">Google Play’de keşfet</span><span class="play-label-short">Google Play</span></a></div>
+  <div class="hero-feature-pills"><span data-i18n="heroDailyPill">Günlük ücretsiz deneyim</span><span data-i18n="heroCollectionPill">Sana ait koleksiyonlar</span><span data-i18n="heroPremiumPill">Astral Premium</span></div>
+ </div></div>
+ <div class="hero-signature" aria-hidden="true"><img src="assets/hp-logo.webp" width="128" height="128" alt=""><span data-i18n="heroSignature">KENDİNE AİT BİR DÜNYA</span></div>
+</section>
+<div class="shortcut-rail container"><p data-i18n="railTitle">Bugün seni ne çağırıyor?</p><div class="shortcut-list"><a class="shortcut" href="#discover" data-experience-jump="coffee"><img src="assets/coffee-600.webp" width="52" height="52" alt="" loading="lazy"><span data-i18n="coffeeName">Kahve</span><svg class="line-icon" aria-hidden="true"><use href="#icon-plus"/></svg></a><a class="shortcut" href="#discover" data-experience-jump="tarot"><img src="assets/tarot-600.webp" width="52" height="52" alt="" loading="lazy"><span data-i18n="tarotName">Tarot</span><svg class="line-icon" aria-hidden="true"><use href="#icon-plus"/></svg></a><a class="shortcut" href="#discover" data-experience-jump="katina"><img src="assets/katina-600.webp" width="52" height="52" alt="" loading="lazy"><span data-i18n="katinaName">Katina</span><svg class="line-icon" aria-hidden="true"><use href="#icon-plus"/></svg></a><a class="shortcut" href="#discover" data-experience-jump="dream"><img src="assets/dream-600.webp" width="52" height="52" alt="" loading="lazy"><span data-i18n="dreamName">Rüyalar</span><svg class="line-icon" aria-hidden="true"><use href="#icon-plus"/></svg></a></div></div>
+<section class="manifesto container" aria-label="Hocus Pocus"><div><span data-i18n="stripWordOne">Bir fincan.</span><svg aria-hidden="true"><use href="#icon-spark"/></svg><span data-i18n="stripWordTwo">Bir kart.</span><svg aria-hidden="true"><use href="#icon-spark"/></svg><span data-i18n="stripWordThree">Bir rüya.</span><em data-i18n="stripWordFour">Senin hikâyen.</em></div></section>
+<section class="collection section container" id="discover" aria-labelledby="explore-title">
+ <div class="section-intro"><div><p class="eyebrow" data-i18n="exploreEyebrow">HOCUS POCUS KOLEKSİYONU</p><h2 id="explore-title"><span data-i18n="exploreTitle">Dört ayrı dünya.</span><em data-i18n="exploreTitleEnd">Tek bir sen.</em></h2></div><div class="section-context"><p class="section-description" data-i18n="exploreDescription">Bir deneyim seç. Sana yakın gelen sembollerin, duyguların ve hikâyelerin dünyasına adım at.</p><button type="button" class="chooser-link" data-open-chooser aria-haspopup="dialog" aria-controls="experience-chooser" hidden><svg aria-hidden="true"><use href="#icon-spark"/></svg><span data-i18n="chooserCta">Nereden başlasam?</span></button></div></div>
+ <div class="experience-shell" data-theme="tarot">
+  <div class="experience-tabs" role="tablist" aria-label="Hocus Pocus"><button class="experience-tab" id="tab-coffee" role="tab" aria-selected="false" aria-controls="experience-panel" data-experience="coffee" tabindex="-1"><span data-i18n="coffeeName">Kahve</span><small data-i18n="coffeeShort">Bir fincan dolusu hikâye</small></button><button class="experience-tab" id="tab-tarot" role="tab" aria-selected="true" aria-controls="experience-panel" data-experience="tarot" tabindex="0"><span data-i18n="tarotName">Tarot</span><small data-i18n="tarotShort">Kartlarda yeni bir bakış</small></button><button class="experience-tab" id="tab-katina" role="tab" aria-selected="false" aria-controls="experience-panel" data-experience="katina" tabindex="-1"><span data-i18n="katinaName">Katina</span><small data-i18n="katinaShort">Kalbinin diline kulak ver</small></button><button class="experience-tab" id="tab-dream" role="tab" aria-selected="false" aria-controls="experience-panel" data-experience="dream" tabindex="-1"><span data-i18n="dreamName">Rüyalar</span><small data-i18n="dreamShort">Gecenin bıraktığı izler</small></button></div>
+  <div id="experience-panel" class="experience-stage" role="tabpanel" aria-labelledby="tab-tarot" tabindex="0">
+   <div class="stage-art"><img id="stage-image" src="assets/tarot-1000.webp" srcset="assets/tarot-600.webp 600w, assets/tarot-1000.webp 1000w" sizes="(max-width:760px) calc(100vw - 48px), 50vw" width="1000" height="667" alt="Lavanta ve altın tonlarında güneş, ay ve yıldız desenli zarif kartlar" loading="lazy"><span class="stage-kind" id="stage-kind">Tarot</span><div class="stage-art-frame" aria-hidden="true"></div></div>
+   <div class="stage-copy"><p class="eyebrow" data-i18n="detailLabel">DENEYİMİ KEŞFET</p><h3 id="detail-title">Bir kart. Bambaşka bir bakış açısı.</h3><p id="detail-description">Aklındaki soruya kartların sembolik dünyasından bak. Yeni bir ihtimali düşünmek ve iç sesini dinlemek için kendine alan aç.</p><div class="detail-tags"><span id="detail-tag-one">Sembolik kartlar</span><span id="detail-tag-two">Kişisel keşif</span></div><a class="button" href="https://play.google.com/store/apps/details?id=com.hocus_pocus.app" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#icon-spark"/></svg><span data-i18n="detailCta">Uygulamada keşfet</span></a><p class="stage-footnote" data-i18n="stageFooter">Her sembol, yeni bir bakış açısı.</p></div>
+  </div>
+ </div>
+</section>
+<section class="app-showcase section container" id="app-experience" aria-labelledby="app-showcase-title">
+ <div class="app-showcase-grid">
+  <div class="app-showcase-copy">
+   <p class="eyebrow" data-i18n="appEyebrow">SENİNLE YAŞAYAN BİR DÜNYA</p>
+   <h2 id="app-showcase-title"><span data-i18n="appTitle">Küçük anların.</span><em data-i18n="appTitleEnd">Hep yanında.</em></h2>
+   <p class="body-copy" data-i18n="appDescription">Keşfet, sana iyi gelenleri sakla, dilediğinde yeniden dön. Hocus Pocus deneyimini yakından tanı.</p>
+   <div class="app-feature-switch" role="tablist" aria-label="Uygulama özellikleri" data-i18n-aria="appTabList" aria-orientation="vertical">
+    <button type="button" class="app-feature-tab" id="app-feature-explore" data-app-feature="explore" role="tab" aria-selected="true" aria-controls="app-view-explore" tabindex="0"><svg class="app-feature-icon line-icon" aria-hidden="true"><use href="#icon-sun"/></svg><span><strong data-i18n="appTabExplore">Bugünün keşfi</strong><small data-i18n="appTabExploreText">Kahve, tarot, katina ve rüyalar. Her gün kendine küçük bir alan.</small></span></button>
+    <button type="button" class="app-feature-tab" id="app-feature-collection" data-app-feature="collection" role="tab" aria-selected="false" aria-controls="app-view-collection" tabindex="-1"><svg class="app-feature-icon line-icon" aria-hidden="true"><use href="#icon-book"/></svg><span><strong data-i18n="appTabCollection">Sana kalan hikâyeler</strong><small data-i18n="appTabCollectionText">Yorumlarını sakla, koleksiyonlarını oluştur, içgörülerini keşfet.</small></span></button>
+    <button type="button" class="app-feature-tab" id="app-feature-premium" data-app-feature="premium" role="tab" aria-selected="false" aria-controls="app-view-premium" tabindex="-1"><svg class="app-feature-icon line-icon" aria-hidden="true"><use href="#icon-spark"/></svg><span><strong data-i18n="appTabPremium">Biraz daha derine</strong><small data-i18n="appTabPremiumText">Sesli dinleme, ayrıntılı yorumlar ve Astral ayrıcalıkları.</small></span></button>
+   </div>
+   <a class="button button-outline app-showcase-link" href="https://play.google.com/store/apps/details?id=com.hocus_pocus.app" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#icon-play"/></svg><span data-i18n="googlePlay">Google Play’de keşfet</span></a>
+  </div>
+  <div class="app-device-stage">
+   <div class="web-phone" data-view="explore">
+    <div class="web-phone-status" aria-hidden="true"><span>9:41</span><span><svg viewBox="0 0 42 16"><path d="M2 13V9m4 4V6m4 7V3m4 10V1" stroke="currentColor" stroke-width="3"/><rect x="23" y="2" width="15" height="10" rx="2" fill="none" stroke="currentColor"/><rect x="25" y="4" width="11" height="6" rx="1" fill="currentColor"/><path d="M40 5v4" stroke="currentColor" stroke-width="2"/></svg></span></div>
+    <div class="web-phone-header"><div class="web-phone-brand"><img src="assets/hp-logo.webp" width="52" height="52" alt="Hocus Pocus"><span class="web-phone-tier" hidden><strong>PREMIUM</strong><small data-i18n="phoneActive">Aktif</small></span></div><span class="web-phone-avatar" aria-hidden="true">E</span></div>
+    <div class="web-phone-body">
+     <div class="web-phone-screen" id="app-view-explore" role="tabpanel" aria-labelledby="app-feature-explore" tabindex="0">
+      <p class="eyebrow" data-i18n="phoneGreeting">Kendine küçük bir an.</p><h3><span data-i18n="phoneHomeTitle">Bugün biraz</span><em data-i18n="phoneHomeTitleEnd">kendine dön.</em></h3>
+      <div class="web-daily-card"><img src="assets/hero-world-mobile.webp" width="960" height="640" alt="" loading="lazy"><div class="web-daily-copy"><small data-i18n="phoneDaily">GÜNLÜK HAKKIN</small><strong><span data-i18n="phoneDailyTitle">Bir küçük mola.</span><em data-i18n="phoneDailyTitleEnd">Bugün bizden.</em></strong><span data-i18n="phoneDailyText">Dört deneyimden birini keşfet.</span></div></div>
+      <div class="web-phone-tiles"><div class="web-phone-tile"><svg class="line-icon" aria-hidden="true"><use href="#icon-coffee"/></svg><span><strong data-i18n="coffeeName">Kahve</strong><small data-i18n="phoneCoffeeText">Fincanında kalan izler</small></span></div><div class="web-phone-tile"><svg class="line-icon" aria-hidden="true"><use href="#icon-spark"/></svg><span><strong data-i18n="tarotName">Tarot</strong><small data-i18n="phoneTarotText">Kartlarda yeni bir bakış</small></span></div></div>
+     </div>
+     <div class="web-phone-screen" id="app-view-collection" role="tabpanel" aria-labelledby="app-feature-collection" tabindex="0" hidden>
+      <p class="eyebrow" data-i18n="phoneCollectionEyebrow">SENİN KOLEKSİYONUN</p><h3><span data-i18n="phoneCollectionTitle">Sana kalan</span><em data-i18n="phoneCollectionTitleEnd">hikâyeler.</em></h3><p class="web-phone-lead" data-i18n="phoneCollectionText">Saklamak istediğin küçük anlar, bir arada.</p>
+      <div class="web-mini-tabs" aria-hidden="true"><span class="is-active" data-i18n="phoneHistory">Geçmiş</span><span data-i18n="phoneCollections">Koleksiyonlar</span><span data-i18n="phoneInsights">İçgörüler</span></div>
+      <div class="web-reading-row"><img src="assets/coffee-600.webp" width="48" height="56" alt="" loading="lazy"><span><strong data-i18n="phoneReadingCoffee">Bir fincanlık mola</strong><small data-i18n="phoneSaved">Koleksiyonuna kaydedildi</small></span></div>
+      <div class="web-reading-row"><img src="assets/tarot-600.webp" width="48" height="56" alt="" loading="lazy"><span><strong data-i18n="phoneReadingTarot">Yeni bir bakış</strong><small data-i18n="phoneSaved">Koleksiyonuna kaydedildi</small></span></div>
+      <div class="web-reading-row"><img src="assets/dream-600.webp" width="48" height="56" alt="" loading="lazy"><span><strong data-i18n="phoneReadingDream">Geceden kalan bir iz</strong><small data-i18n="phoneSaved">Koleksiyonuna kaydedildi</small></span></div>
+      <div class="web-insight-strip"><svg class="line-icon" aria-hidden="true"><use href="#icon-sun"/></svg><span><strong data-i18n="phoneInsightTitle">Küçük anların birikiyor.</strong><small data-i18n="phoneInsightText">Yorumlarını yeniden keşfet.</small></span></div>
+     </div>
+     <div class="web-phone-screen" id="app-view-premium" role="tabpanel" aria-labelledby="app-feature-premium" tabindex="0" hidden>
+      <div class="web-premium-mark"><img src="assets/hp-logo.webp" width="94" height="94" alt="" loading="lazy"></div><p class="eyebrow" data-i18n="premiumEyebrow">ASTRAL PREMIUM</p><h3><span data-i18n="phonePremiumTitle">Kendine biraz</span><em data-i18n="phonePremiumTitleEnd">daha alan.</em></h3><p class="web-phone-lead" data-i18n="phonePremiumText">Her keşfe daha çok yer ayır.</p>
+      <div class="web-premium-mini-benefits"><div><svg class="line-icon" aria-hidden="true"><use href="#icon-check"/></svg><span data-i18n="phoneDeep">Derin yorumlar</span></div><div><svg class="line-icon" aria-hidden="true"><use href="#icon-check"/></svg><span data-i18n="phoneAudio">Sesli dinleme</span></div><div><svg class="line-icon" aria-hidden="true"><use href="#icon-check"/></svg><span data-i18n="phoneAdfree">Reklamsız deneyim</span></div></div>
+      <a class="web-mini-cta" href="#premium" data-i18n="navPremium">Premium</a>
+     </div>
     </div>
-    <div class="footer-links">
-      <a href="privacy.html" data-i18n="privacy">Privacy Policy</a>
-      <a href="delete-account.html" data-i18n="deleteAccount">Delete Account</a>
-      <a href="app-ads.txt">app-ads.txt</a>
-    </div>
+    <div class="web-phone-nav" aria-hidden="true"><span class="is-active" data-phone-nav="explore"><svg class="line-icon"><use href="#icon-home"/></svg><small data-i18n="phoneNavExplore">Keşfet</small></span><span data-phone-nav="collection"><svg class="line-icon"><use href="#icon-book"/></svg><small data-i18n="phoneNavReadings">Yorumlarım</small></span><span><svg class="line-icon"><use href="#icon-chat"/></svg><small data-i18n="phoneNavCafe">Kafe</small></span><span data-phone-nav="premium"><svg class="line-icon"><use href="#icon-user"/></svg><small data-i18n="phoneNavProfile">Profil</small></span></div>
+   </div>
+   <p class="web-phone-note" data-i18n="appPreviewNote">Uygulama tasarımından örnek görünüm.</p>
+  </div>
+ </div>
+</section>
+<section class="symbol-section" aria-labelledby="symbol-title"><div class="container symbol-inner"><div class="symbol-copy"><p class="eyebrow" data-i18n="galleryEyebrow">DETAYLARDA SAKLI</p><h2 id="symbol-title"><span data-i18n="galleryTitle">Biraz merak.</span><em data-i18n="galleryTitleEnd">Bambaşka bir his.</em></h2><p class="body-copy" data-i18n="tarotPeekText">Güneş, ay ve yıldızların anlattığı hikâyeler.</p><button type="button" class="button button-outline" id="flip-toggle" aria-controls="symbol-card" aria-pressed="false"><svg class="line-icon" aria-hidden="true"><use href="#icon-plus"/></svg><span data-flip-label>Kartı çevir</span></button><p id="symbol-result" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></p><p class="symbol-disclaimer"><span class="gold-dot"></span><span data-i18n="flipDisclaimer">Sembolik bir keşif</span></p></div>
+ <div class="deck-scene"><div class="deck-orbit" aria-hidden="true"></div><div class="decor-card decor-card-left" aria-hidden="true"><span></span><svg class="line-icon"><use href="#icon-moon"/></svg></div><div class="decor-card decor-card-right" aria-hidden="true"><span></span><svg class="line-icon"><use href="#icon-sun"/></svg></div>
+ <button type="button" class="symbol-card" id="symbol-card" aria-pressed="false" aria-label="Kartı çevir"><span class="card-rotator"><span class="card-face card-back"><span class="card-inset"></span><img class="card-brand-monogram" src="assets/hp-logo.webp" width="86" height="86" alt="Hocus Pocus" loading="lazy"><svg class="card-celestial" viewBox="0 0 160 160" aria-hidden="true"><circle cx="80" cy="80" r="58"/><circle cx="80" cy="80" r="43"/><path d="M80 7v146M7 80h146M28 28l104 104M28 132 132 28"/><path d="m80 32 9 39 39 9-39 9-9 39-9-39-39-9 39-9 9-39Z"/></svg><span class="card-bottom-star"><svg aria-hidden="true"><use href="#icon-spark"/></svg></span></span><span class="card-face card-front" aria-hidden="true"><span class="card-inset"></span><svg class="reveal-sun line-icon" aria-hidden="true"><use href="#icon-sun"/></svg><strong data-i18n="flipRevealTitle">Güneş</strong><span data-i18n="flipRevealText">Açıklık, canlılık ve yeni bir bakış. Bugün sana ilham veren bir detay bul.</span><small data-i18n="flipDisclaimer">Sembolik bir keşif</small></span></span></button>
+ <svg class="deck-star deck-star-one" aria-hidden="true"><use href="#icon-spark"/></svg><svg class="deck-star deck-star-two" aria-hidden="true"><use href="#icon-spark"/></svg></div>
+</div></section>
+<section class="astral-section container" id="premium" aria-labelledby="astral-title">
+ <div class="astral-panel">
+  <div class="astral-copy"><p class="eyebrow"><img src="assets/hp-logo.webp" width="58" height="58" alt="" loading="lazy"><span data-i18n="premiumEyebrow">ASTRAL PREMIUM</span></p><h2 id="astral-title"><span data-i18n="premiumTitle">Ayrıntılarda</span><em data-i18n="premiumTitleEnd">daha fazlası var.</em></h2><p class="body-copy" data-i18n="premiumDescription">Yorumlarına daha yakından bak. Dinlemek istediğinde sesine kulak ver, keşfine kendi ritminde devam et.</p><a class="button" href="#download" data-i18n="premiumCta">Premium’u uygulamada keşfet</a><p class="astral-note" data-i18n="premiumNote">Güncel plan, ücret ve koşullar uygulamada gösterilir.</p></div>
+  <div class="astral-benefits">
+   <article><svg class="line-icon" aria-hidden="true"><use href="#icon-credit"/></svg><strong data-i18n="premiumCreditsTitle">Aylık 5.000 kredi</strong><p data-i18n="premiumCreditsText">Keşiflerine her ay yeni bir alan.</p></article>
+   <article><svg class="line-icon" aria-hidden="true"><use href="#icon-book"/></svg><strong data-i18n="premiumDeepTitle">Derin yorumlar</strong><p data-i18n="premiumDeepText">Sembollere ve hikâyene daha yakından bak.</p></article>
+   <article><svg class="line-icon" aria-hidden="true"><use href="#icon-audio"/></svg><strong data-i18n="premiumAudioTitle">Sesli dinleme</strong><p data-i18n="premiumAudioText">Kendine ayırdığın anı dinleyerek yaşa.</p></article>
+   <article><svg class="line-icon" aria-hidden="true"><use href="#icon-moon"/></svg><strong data-i18n="premiumAdfreeTitle">Reklamsız deneyim</strong><p data-i18n="premiumAdfreeText">Dikkatin yalnızca kendi dünyanda kalsın.</p></article>
+  </div>
+ </div>
+</section>
+<section class="faq-section section container" id="faq" aria-labelledby="faq-title"><div class="faq-heading"><p class="eyebrow" data-i18n="faqEyebrow">AKLINDA KALMASIN</p><h2 id="faq-title" data-i18n="faqTitle">Biraz daha yakından tanışalım.</h2><a class="support-link" href="mailto:business@experlize.net" data-i18n="footerContact">Bize ulaş</a></div><div class="faq-list">
+ <details open><summary><span data-i18n="faqOneQ">Hocus Pocus’ta neler keşfedebilirim?</span><svg class="line-icon" aria-hidden="true"><use href="#icon-plus"/></svg></summary><p data-i18n="faqOneA">Kahve, Tarot, Katina ve rüya yorumlarını tek bir mobil deneyimde keşfedebilirsin.</p></details>
+ <details><summary><span data-i18n="faqTwoQ">Günlük erişim ve krediler nasıl çalışır?</span><svg class="line-icon" aria-hidden="true"><use href="#icon-plus"/></svg></summary><p data-i18n="faqTwoA">Uygulamada günlük erişim sunulur. Uygun reklamları izleyerek ek kredi kazanabilirsin.</p></details>
+ <details><summary><span data-i18n="faqPremiumQ">Astral Premium neler sunar?</span><svg class="line-icon" aria-hidden="true"><use href="#icon-plus"/></svg></summary><p data-i18n="faqPremiumA">Astral Premium; sesli dinleme, derin yorumlar, reklamsız deneyim ve aylık 5.000 kredi ayrıcalıklarını bir araya getirir. Güncel plan ve koşulları uygulamada inceleyebilirsin.</p></details>
+ <details><summary><span data-i18n="faqThreeQ">Hangi dillerde kullanabilirim?</span><svg class="line-icon" aria-hidden="true"><use href="#icon-plus"/></svg></summary><p data-i18n="faqThreeA">Türkçe, İngilizce ve Hintçe görüntüleyebilirsin.</p></details>
+ <details><summary><span data-i18n="faqFourQ">Nasıl destek alabilirim?</span><svg class="line-icon" aria-hidden="true"><use href="#icon-plus"/></svg></summary><p data-i18n="faqFourA">Soruların için business@experlize.net adresine yazabilirsin.</p></details>
+</div></section>
+<section class="download-section" id="download" aria-labelledby="download-title"><div class="download-art" aria-hidden="true"><img src="assets/dream-1000.webp" width="1000" height="667" alt="" loading="lazy"></div><div class="container download-inner"><div class="download-copy"><div class="download-brand"><img src="assets/hp-logo.webp" alt="Hocus Pocus" width="62" height="62" loading="lazy"><span>Hocus Pocus</span></div><p class="eyebrow" data-i18n="downloadEyebrow">KÜÇÜK BİR AN, YENİ BİR BAKIŞ</p><h2 id="download-title"><span data-i18n="downloadTitle">Günün en güzel ritüeli:</span><em data-i18n="downloadTitleEnd">kendin.</em></h2><p class="body-copy" data-i18n="downloadDescription">Biraz merak, biraz sezgi. Hocus Pocus ile kendi dünyana açılan kapıyı arala.</p><a class="button" href="https://play.google.com/store/apps/details?id=com.hocus_pocus.app" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#icon-play"/></svg><span data-i18n="googlePlay">Google Play’de keşfet</span></a></div></div></section>
+</main>
+  <footer class="site-footer container">
+    <div class="footer-top"><div><a class="brand footer-brand" href="#top"><img src="assets/hp-logo.webp" width="62" height="62" alt="" class="brand-icon" loading="lazy"><span class="brand-wordmark">Hocus Pocus<span class="brand-dot">.</span></span></a><p data-i18n="footerTagline">Günün içinde, kendine küçük bir alan.</p></div><a class="contact-link" href="mailto:business@experlize.net"><span data-i18n="footerContact">Bize ulaş</span><strong>business@experlize.net</strong></a></div>
+    <div class="footer-wordmark" aria-hidden="true">Hocus Pocus<span>.</span></div>
+    <div class="footer-bottom"><p data-i18n="copyright">© 2026 Experlize LTD. Tüm hakları saklıdır.</p><div class="footer-links"><a href="privacy.html" target="_blank" rel="noopener noreferrer" data-i18n="privacy">Gizlilik politikası</a><a href="delete-account.html" target="_blank" rel="noopener noreferrer" data-i18n="deleteAccount">Hesap silme</a></div><span class="footer-languages" data-i18n="footerLanguages">Türkçe · English · हिन्दी</span></div>
   </footer>
-
-  <script src="script.js"></script>
+  <dialog id="experience-chooser" class="experience-chooser" aria-labelledby="chooser-title" aria-describedby="chooser-description">
+    <div class="chooser-inner">
+      <button type="button" class="chooser-close icon-button" data-close-chooser aria-label="Seçimi kapat" data-i18n-aria="chooserClose"><svg class="line-icon" aria-hidden="true"><use href="#icon-plus"/></svg></button>
+      <p class="eyebrow" data-i18n="chooserEyebrow">İÇİNDEN GELENİ TAKİP ET</p>
+      <h2 id="chooser-title" tabindex="-1" data-i18n="chooserTitle">Bugün neyi keşfetmek istersin?</h2>
+      <p id="chooser-description" data-i18n="chooserDescription">Sana yakın geleni seç; birlikte bir başlangıç bulalım.</p>
+      <div class="chooser-options">
+        <button type="button" class="chooser-option" data-choose-experience="coffee"><img src="assets/coffee-600.webp" width="72" height="86" alt="" loading="lazy"><span><strong data-i18n="chooserCoffeeTitle">Kahvemin izlerini</strong><small data-i18n="chooserCoffeeText">Bir fincanın bıraktığı şekiller ve hikâyeler.</small></span></button>
+        <button type="button" class="chooser-option" data-choose-experience="tarot"><img src="assets/tarot-600.webp" width="72" height="86" alt="" loading="lazy"><span><strong data-i18n="chooserTarotTitle">Aklımdaki soruyu</strong><small data-i18n="chooserTarotText">Kartların sembollerinden yeni bir bakış.</small></span></button>
+        <button type="button" class="chooser-option" data-choose-experience="katina"><img src="assets/katina-600.webp" width="72" height="86" alt="" loading="lazy"><span><strong data-i18n="chooserKatinaTitle">İçimden geçenleri</strong><small data-i18n="chooserKatinaText">Duygulara ve ilişkilere küçük bir pencere.</small></span></button>
+        <button type="button" class="chooser-option" data-choose-experience="dream"><img src="assets/dream-600.webp" width="72" height="86" alt="" loading="lazy"><span><strong data-i18n="chooserDreamTitle">Hatırladığım rüyayı</strong><small data-i18n="chooserDreamText">Geceden kalan imgelerin peşinde.</small></span></button>
+      </div>
+      <p class="chooser-note" data-i18n="chooserNote">Seçimini her zaman değiştirebilirsin.</p>
+    </div>
+  </dialog>
+  <aside class="mobile-dock" id="mobile-dock" aria-label="Google Play" hidden>
+    <img src="assets/hp-logo.webp" width="38" height="38" alt="">
+    <p><strong data-i18n="dockTitle">Biraz sihir, hep yanında.</strong><span>Hocus Pocus · Google Play</span></p>
+    <a class="button dock-cta" href="https://play.google.com/store/apps/details?id=com.hocus_pocus.app" target="_blank" rel="noopener noreferrer"><span data-i18n="dockCta">Keşfet</span></a>
+    <button type="button" class="dock-close icon-button" aria-label="İndirme çubuğunu kapat" data-i18n-aria="dockClose"><svg class="line-icon" aria-hidden="true"><use href="#icon-plus"/></svg></button>
+  </aside>
+  <script src="i18n.js"></script>
+  <script src="app.js"></script>
 </body>
 </html>
