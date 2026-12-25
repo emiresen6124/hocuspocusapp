@@ -1131,3 +1131,83 @@ html[lang="hi"] .legal-card h2{font-size:1.35rem;line-height:1.5}
 }
 @media(max-width:480px){.legal-tools{gap:8px}}
 @media(max-width:380px){.legal-nav{grid-template-columns:minmax(0,1fr)}}
+
+/* Every day: wheel, streak, card of the day and language rooms */
+.daily{padding-top:20px}
+.daily-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.daily-panel{position:relative;min-width:0;padding:36px;border:1px solid #e5d8eb;border-radius:26px;background:linear-gradient(-145deg,#fffefd,#f5edf9);box-shadow:0 14px 38px #71429412;overflow:hidden}
+.daily-panel h3{margin:10px 0 0;font:500 2.35rem/1.12 var(--serif);letter-spacing:-.6px;color:var(--ink)}
+.daily-lead{margin:14px 0 0;color:var(--muted);font-size:1rem;line-height:1.75}
+.daily-note{margin:14px 0 0;color:var(--muted);font-size:.8125rem;line-height:1.65}
+.daily-wheel{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,1fr);align-items:center;gap:56px;padding:44px 52px}
+.daily-wheel h3{font-size:3.1rem;line-height:1.06}
+.daily-wheel .button{margin-top:26px}
+.daily-wheel .button:disabled{opacity:.6;cursor:default}
+.wheel-stage{position:relative;max-width:470px;width:100%;margin-inline:auto}
+.wheel-stage::before{content:"";position:absolute;inset:-8%;border-radius:50%;background:radial-gradient(circle,#c9a3e466 38%,transparent 68%)}
+.wheel{position:relative;display:block;width:100%;height:auto;overflow:visible;filter:drop-shadow(0 14px 18px #3a1d5047)}
+.wheel-turn{transform-box:view-box;transform-origin:174px 190px}
+.wheel text{text-anchor:middle}
+.wheel-number{font:600 35px var(--serif);font-variant-numeric:lining-nums}
+.wheel-word{font:700 11.5px var(--sans)}
+.wheel-odds{margin-top:22px;border-top:1px solid #e5d8eb}
+.wheel-odds summary{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:52px;cursor:pointer;list-style:none;font-weight:600;color:var(--ink)}
+.wheel-odds summary::-webkit-details-marker{display:none}
+.wheel-odds summary svg{width:18px;height:18px;flex:none;color:var(--purple);transition:transform .2s}
+.wheel-odds[open] summary svg{transform:rotate(-45deg)}
+.wheel-odds ul{margin:0;padding:0;list-style:none}
+.wheel-odds li{display:flex;justify-content:space-between;gap:16px;padding:9px 0;border-top:1px solid #eee4f3;color:var(--muted);font-size:.9375rem}
+.wheel-odds li strong{color:var(--purple);font-weight:700}
+.daily-streak{grid-column:1/-1}
+.streak-days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:10px;margin:28px 0 0;padding:0;list-style:none}
+.streak-days li{min-width:0;text-align:center}
+.streak-days b{display:grid;place-items:center;width:64px;max-width:100%;aspect-ratio:1;margin:0 auto 9px;border:1px solid #dcc9a0;border-radius:50%;background:#fffdf8;color:#5f3480;font:700 1.0625rem/1 var(--sans)}
+.streak-days li:last-child b{border-color:#b08c55;background:linear-gradient(-135deg,#f3e2b8,#c5a066);color:#4b2c5b}
+.streak-days small{display:block;color:var(--muted);font-size:.8125rem;line-height:1.4}
+.daily-card{display:grid;grid-template-columns:150px minmax(0,1fr);align-items:center;gap:32px}
+.daily-card-art{position:relative;height:216px}
+.daily-card-art img{position:absolute;top:18px;right:8px;width:118px;height:178px;object-fit:cover;border:3px solid #f3e2b8;border-radius:13px;box-shadow:0 9px 20px #3a1d5038;transform:rotate(9deg)}
+.daily-card-art img+img{right:28px;transform:rotate(-7deg)}
+.room-list{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 0;padding:0;list-style:none}
+.room-list li{padding:7px 13px;border-radius:11px;background:#eee4f3;color:#5f3480;font-size:.875rem;font-weight:600;line-height:1.5}
+html[lang="hi"] .daily-panel h3{font:500 1.8rem/1.45 'Noto Sans Devanagari',var(--sans);letter-spacing:0}
+html[lang="hi"] .daily-wheel h3{font-size:2.2rem}
+html[data-theme="dark"] .daily-panel{border-color:#43335a;background:linear-gradient(-145deg,#221830,#2c203c);box-shadow:0 16px 42px #0000004d}
+html[data-theme="dark"] .wheel-stage::before{background:radial-gradient(circle,#8e63ab59 38%,transparent 68%)}
+html[data-theme="dark"] .wheel-odds,html[data-theme="dark"] .wheel-odds li{border-color:#43335a}
+html[data-theme="dark"] .streak-days b{border-color:#7d6a4c;background:#17101f;color:#f3ecf8}
+html[data-theme="dark"] .streak-days li:last-child b{border-color:#d9bc87;background:linear-gradient(-135deg,#ecd6a6,#b9935a);color:#2c1540}
+html[data-theme="dark"] .room-list li{background:#3a2a4e;color:#e7d6f3}
+@media(max-width:980px){
+ .daily-wheel{gap:34px;padding:36px 32px}
+ .daily-wheel h3{font-size:2.6rem}
+ .daily-panel{padding:30px 26px}
+ .daily-card{grid-template-columns:minmax(0,1fr);gap:20px}
+ .daily-card-art{width:150px}
+}
+@media(max-width:760px){
+ .daily{padding-top:0}
+ .daily-grid{grid-template-columns:minmax(0,1fr);gap:14px}
+ .daily-panel{padding:28px 22px;border-radius:22px}
+ .daily-wheel{grid-template-columns:minmax(0,1fr);gap:28px}
+ .daily-wheel h3{font-size:2.45rem}
+ .daily-panel h3{font-size:2.1rem}
+ .wheel-stage{max-width:340px}
+ .daily-wheel .button{width:100%}
+ .streak-days{gap:5px}
+ .streak-days b{font-size:.8125rem;margin-bottom:6px}
+ .streak-days small{font-size:.75rem}
+ .daily-card{grid-template-columns:104px minmax(0,1fr);gap:20px}
+ .daily-card-art{width:104px;height:150px}
+ .daily-card-art img{top:12px;right:2px;width:82px;height:124px}
+ .daily-card-art img+img{right:18px}
+ html[lang="hi"] .daily-panel h3{font-size:1.5rem}
+ html[lang="hi"] .daily-wheel h3{font-size:1.75rem}
+}
+@media(max-width:380px){
+ .daily-card{grid-template-columns:82px minmax(0,1fr);gap:18px}
+ .daily-card-art{width:82px;height:126px}
+ .daily-card-art img{width:64px;height:100px}
+ .daily-card-art img+img{right:14px}
+ .daily-panel h3{font-size:1.85rem}
+}

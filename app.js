@@ -158,6 +158,9 @@ const backwardKey = () => document.documentElement.dir === 'rtl' ? 'ArrowRight' 
     document.querySelectorAll('[data-i18n]').forEach(element => { setText(element, translate(element.dataset.i18n)); });
     document.querySelectorAll('[data-i18n-aria]').forEach(element => { element.setAttribute('aria-label', translate(element.dataset.i18nAria)); });
     document.querySelectorAll('[data-i18n-alt]').forEach(element => { element.setAttribute('alt', translate(element.dataset.i18nAlt)); });
+    const percent = new Intl.NumberFormat(language === 'ar' ? 'ar-u-nu-latn' : language, {style: 'percent'});
+    document.querySelectorAll('[data-percent]').forEach(element => { element.textContent = percent.format(element.dataset.percent / 100); });
+    document.querySelectorAll('[data-day]').forEach(element => { element.textContent = translate('streakDay').replace('{n}', element.dataset.day); });
     navigation.setAttribute('aria-label', translate('navLabel'));
     setMenu(false);
     updateExperience();
@@ -195,6 +198,26 @@ const backwardKey = () => document.documentElement.dir === 'rtl' ? 'ArrowRight' 
     flipped = !flipped;
     updateFlip();
   }));
+  // The wheel here is only a demo: it follows the odds shown on the page and gives no prize.
+  const wheelTurn = document.getElementById('wheel-turn');
+  const wheelSpin = document.getElementById('wheel-spin');
+  const wheelOdds = [18, 13, 14, 8, 18, 13, 14, 2];
+  let wheelAngle = 0;
+  wheelSpin.hidden = false;
+  wheelSpin.addEventListener('click', () => {
+    let draw = Math.random() * 100;
+    let slice = wheelOdds.findIndex(odds => (draw -= odds) < 0);
+    if (slice < 0) slice = 0;
+    const from = wheelAngle % 360;
+    const offset = (Math.random() - .5) * 30;
+    wheelAngle = 2160 - slice * 45 + offset;
+    wheelTurn.style.transform = `rotate(${wheelAngle}deg)`;
+    if (reducedMotion.matches || !wheelTurn.animate) return;
+    wheelSpin.disabled = true;
+    const spin = wheelTurn.animate([{transform: `rotate(${from}deg)`}, {transform: `rotate(${wheelAngle}deg)`}], {duration: 4600, easing: 'cubic-bezier(.12,.7,.12,1)'});
+    spin.onfinish = spin.oncancel = () => { wheelSpin.disabled = false; };
+  });
+
   document.addEventListener('hocus:language', event => setLanguage(event.detail));
   document.querySelector('.language-button').addEventListener('click', () => {
     if (menuButton.getAttribute('aria-expanded') === 'true') setMenu(false);
