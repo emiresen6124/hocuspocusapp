@@ -1159,10 +1159,11 @@ html[lang="hi"] .legal-card h2{font-size:1.35rem;line-height:1.5}
 .wheel-odds li{display:flex;justify-content:space-between;gap:16px;padding:9px 0;border-top:1px solid #eee4f3;color:var(--muted);font-size:.9375rem}
 .wheel-odds li strong{color:var(--purple);font-weight:700}
 .daily-streak{grid-column:1/-1}
-.streak-days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:10px;margin:28px 0 0;padding:0;list-style:none}
-.streak-days li{min-width:0;text-align:center}
-.streak-days b{display:grid;place-items:center;width:64px;max-width:100%;aspect-ratio:1;margin:0 auto 9px;border:1px solid #dcc9a0;border-radius:50%;background:#fffdf8;color:#5f3480;font:700 1.0625rem/1 var(--sans)}
+.streak-days{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px 10px;margin:28px 0 0;padding:0;list-style:none}
+.streak-days li{flex:0 0 78px;text-align:center}
+.streak-days b{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;width:78px;height:78px;margin:0 auto 9px;border:1px solid #dcc9a0;border-radius:50%;background:#fffdf8;color:#5f3480;font:700 1.0625rem/1 var(--sans)}
 .streak-days li:last-child b{border-color:#b08c55;background:linear-gradient(135deg,#f3e2b8,#c5a066);color:#4b2c5b}
+.streak-days i{font:600 .6875rem/1.2 var(--sans)}
 .streak-days small{display:block;color:var(--muted);font-size:.8125rem;line-height:1.4}
 .daily-card{display:grid;grid-template-columns:150px minmax(0,1fr);align-items:center;gap:32px}
 .daily-card-art{position:relative;height:216px}
@@ -1194,9 +1195,10 @@ html[data-theme="dark"] .room-list li{background:#3a2a4e;color:#e7d6f3}
  .daily-panel h3{font-size:2.1rem}
  .wheel-stage{max-width:340px}
  .daily-wheel .button{width:100%}
- .streak-days{gap:5px}
- .streak-days b{font-size:.8125rem;margin-bottom:6px}
- .streak-days small{font-size:.75rem}
+ .streak-days{justify-content:center;gap:16px 0}
+ .streak-days li{flex-basis:25%}
+ .streak-days b{width:62px;height:62px;gap:2px;font-size:1rem}
+ .streak-days i{font-size:.625rem}
  .daily-card{grid-template-columns:104px minmax(0,1fr);gap:20px}
  .daily-card-art{width:104px;height:150px}
  .daily-card-art img{top:12px;left:2px;width:82px;height:124px}
@@ -1210,4 +1212,5 @@ html[data-theme="dark"] .room-list li{background:#3a2a4e;color:#e7d6f3}
  .daily-card-art img{width:64px;height:100px}
  .daily-card-art img+img{left:14px}
  .daily-panel h3{font-size:1.85rem}
+ .streak-days b{width:54px;height:54px;font-size:.9375rem}
 }
