@@ -1033,3 +1033,15 @@ html[data-theme="dark"] .download-art::before{background:linear-gradient(#241a33
 html[data-theme="dark"] .site-header,html[data-theme="dark"] .site-header.has-scrolled{background:transparent}
 html[data-theme="dark"] .site-header::before{background:#221830d9}
 }
+
+/* Card back: the gold mark sits inside the card's own gold medallion. */
+img::selection{background:transparent!important}
+.deck-scene{-webkit-user-select:none;user-select:none}
+.card-medallion{position:relative;display:grid;place-items:center;width:84%;aspect-ratio:1}
+.card-medallion>svg{position:absolute;inset:0;width:100%;height:100%;fill:none;stroke:#e1c796;stroke-width:.8}
+.card-medallion .medal-gem{fill:#e1c796;stroke:none}
+.card-medallion>img{position:relative;width:55%;height:auto;margin-left:-1%;filter:drop-shadow(0 3px 5px #2b123e66)}
+.card-top-star,.card-back .card-bottom-star{position:absolute;left:0;right:0;margin:0;display:grid;place-items:center}
+.card-top-star{top:13%}
+.card-back .card-bottom-star{bottom:13%}
+.card-top-star svg,.card-back .card-bottom-star svg{width:12px;height:12px}
