@@ -8,20 +8,25 @@
   <meta name="theme-color" content="#fcf9fd">
   <link rel="canonical" href="https://hocuspocusapp.com/privacy.html">
   <link rel="icon" type="image/png" href="assets/favicon.png">
-  <script src="legal.js?v=8"></script>
   <script src="theme.js?v=7"></script>
-  <link rel="stylesheet" href="styles.css?v=8">
+  <link rel="stylesheet" href="styles.css?v=9" id="styles">
+  <link rel="stylesheet" href="styles-rtl.css?v=9" id="styles-rtl" disabled>
+  <link rel="stylesheet" href="arabic.css?v=9">
+  <script src="language-menu.js?v=9"></script>
+  <script src="legal.js?v=9"></script>
 </head>
 <body>
   <div class="legal-page">
     <header class="legal-top">
       <a class="back-link" href="index.html"><img src="assets/hp-logo.webp" width="56" height="56" alt=""><span translate="no">Hocus Pocus</span></a>
-      <div class="legal-tools"><div class="legal-language" role="group" aria-label="Language"><button type="button" data-legal-language="tr" lang="tr">Türkçe</button><button type="button" data-legal-language="en" lang="en">English</button></div><button class="theme-toggle" type="button" aria-label="Switch to dark mode"><svg class="line-icon moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.2A8.2 8.2 0 0 1 9.8 4a8.2 8.2 0 1 0 10.2 10.2Z"/></svg><svg class="line-icon sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M18.7 5.3l-1.4 1.4M6.7 17.3l-1.4 1.4"/></svg></button></div>
+      <div class="legal-tools"><div class="language-wrap">
+          <button class="language-button" type="button" aria-haspopup="listbox" aria-expanded="false" aria-controls="language-list" aria-label="Choose your language"><svg class="language-icon line-icon" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="13"/><ellipse cx="16" cy="16" rx="6" ry="13"/><path d="M3 16h26M6 8h20M6 24h20"/></svg><span class="language-code">EN</span><svg class="select-chevron" viewBox="0 0 12 8" aria-hidden="true"><path d="m1 1 5 5 5-5"/></svg></button>
+        </div><button class="theme-toggle" type="button" aria-label="Switch to dark mode"><svg class="line-icon moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.2A8.2 8.2 0 0 1 9.8 4a8.2 8.2 0 1 0 10.2 10.2Z"/></svg><svg class="line-icon sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M18.7 5.3l-1.4 1.4M6.7 17.3l-1.4 1.4"/></svg></button></div>
     </header>
     <div class="legal-layout">
-      <nav class="legal-nav" aria-label="Legal"><a href="terms.html"><span lang="en">Terms of service</span><span lang="tr">Hizmet şartları</span></a><a href="privacy.html" aria-current="page"><span lang="en">Privacy policy</span><span lang="tr">Gizlilik politikası</span></a><a href="cookies.html"><span lang="en">Cookies and device storage</span><span lang="tr">Çerezler ve cihaz depolaması</span></a><a href="purchases.html"><span lang="en">Purchases and refunds</span><span lang="tr">Satın alma ve iade</span></a><a href="community.html"><span lang="en">Community rules</span><span lang="tr">Topluluk kuralları</span></a><a href="delete-account.html"><span lang="en">Account deletion</span><span lang="tr">Hesap silme</span></a></nav>
+      <nav class="legal-nav" aria-label="Legal"><a href="terms.html"><span lang="en">Terms of service</span><span lang="tr">Hizmet şartları</span><span lang="ar">شروط الخدمة</span><span lang="hi">सेवा की शर्तें</span><span lang="es">Términos del servicio</span><span lang="pt">Termos de serviço</span><span lang="de">Nutzungsbedingungen</span><span lang="fr">Conditions d’utilisation</span><span lang="id">Ketentuan layanan</span></a><a href="privacy.html" aria-current="page"><span lang="en">Privacy policy</span><span lang="tr">Gizlilik politikası</span><span lang="ar">سياسة الخصوصية</span><span lang="hi">गोपनीयता नीति</span><span lang="es">Política de privacidad</span><span lang="pt">Política de privacidade</span><span lang="de">Datenschutzerklärung</span><span lang="fr">Politique de confidentialité</span><span lang="id">Kebijakan privasi</span></a><a href="cookies.html"><span lang="en">Cookies and device storage</span><span lang="tr">Çerezler ve cihaz depolaması</span><span lang="ar">ملفات تعريف الارتباط والتخزين على الجهاز</span><span lang="hi">कुकीज़ और डिवाइस स्टोरेज</span><span lang="es">Cookies y almacenamiento en el dispositivo</span><span lang="pt">Cookies e armazenamento no dispositivo</span><span lang="de">Cookies und Gerätespeicher</span><span lang="fr">Cookies et stockage sur l’appareil</span><span lang="id">Cookie dan penyimpanan perangkat</span></a><a href="purchases.html"><span lang="en">Purchases and refunds</span><span lang="tr">Satın alma ve iade</span><span lang="ar">المشتريات والاسترداد</span><span lang="hi">खरीदारी और रिफ़ंड</span><span lang="es">Compras y reembolsos</span><span lang="pt">Compras e reembolsos</span><span lang="de">Käufe und Erstattungen</span><span lang="fr">Achats et remboursements</span><span lang="id">Pembelian dan pengembalian dana</span></a><a href="community.html"><span lang="en">Community rules</span><span lang="tr">Topluluk kuralları</span><span lang="ar">قواعد المجتمع</span><span lang="hi">समुदाय के नियम</span><span lang="es">Normas de la comunidad</span><span lang="pt">Regras da comunidade</span><span lang="de">Community-Regeln</span><span lang="fr">Règles de la communauté</span><span lang="id">Aturan komunitas</span></a><a href="delete-account.html"><span lang="en">Account deletion</span><span lang="tr">Hesap silme</span><span lang="ar">حذف الحساب</span><span lang="hi">खाता हटाएँ</span><span lang="es">Eliminar cuenta</span><span lang="pt">Excluir conta</span><span lang="de">Konto löschen</span><span lang="fr">Supprimer le compte</span><span lang="id">Hapus akun</span></a></nav>
       <main>
-      <article class="legal-card" lang="en" data-title="Privacy policy | Hocus Pocus">
+      <article class="legal-card" lang="en" data-title="Privacy policy | Hocus Pocus" data-description="What information Hocus Pocus processes, why, and how you can use your rights." data-legal="Legal">
         <span class="eyebrow">Last updated: 25 December 2026</span>
         <h1>Privacy policy</h1>
         <p>This policy explains how Experlize LTD (“we”, “us”) processes information when you use the Hocus Pocus mobile application and website. Experlize LTD is the company responsible for your data.</p>
@@ -54,7 +59,7 @@
         <h2>14. Contact</h2>
         <p>Experlize LTD<br>71–75 Shelton Street, Covent Garden, London, WC2H 9JQ, United Kingdom<br>Email: <a href="mailto:business@experlize.net">business@experlize.net</a></p>
       </article>
-      <article class="legal-card" lang="tr" data-title="Gizlilik politikası | Hocus Pocus">
+      <article class="legal-card" lang="tr" data-title="Gizlilik politikası | Hocus Pocus" data-description="Hocus Pocus’un hangi bilgileri neden işlediği ve haklarını nasıl kullanabileceğin." data-legal="Yasal">
         <span class="eyebrow">Son güncelleme: 25 Aralık 2026</span>
         <h1>Gizlilik politikası</h1>
         <p>Bu politika, Hocus Pocus mobil uygulamasını ve sitesini kullandığında Experlize LTD’nin (“biz”) bilgilerini nasıl işlediğini açıklar. Verilerinden sorumlu şirket Experlize LTD’dir.</p>
@@ -86,6 +91,237 @@
         <p>Hizmetlerimiz, yasal yükümlülükler veya mağaza kuralları değiştiğinde bu politikayı güncelleyebiliriz. Güncel metin yeni tarihiyle bu sayfada yayımlanır.</p>
         <h2>14. İletişim</h2>
         <p>Experlize LTD<br>71–75 Shelton Street, Covent Garden, London, WC2H 9JQ, United Kingdom<br>E-posta: <a href="mailto:business@experlize.net">business@experlize.net</a></p>
+      </article>
+      <article class="legal-card" lang="ar" data-title="سياسة الخصوصية | Hocus Pocus" data-description="ما المعلومات التي يعالجها Hocus Pocus ولماذا، وكيف تمارس حقوقك." data-legal="قانوني">
+        <span class="eyebrow">آخر تحديث: 25 ديسمبر 2026</span>
+        <h1>سياسة الخصوصية</h1>
+        <p>توضح هذه السياسة كيف تعالج شركة Experlize LTD («نحن») المعلومات عند استخدامك تطبيق Hocus Pocus وموقعه. وشركة Experlize LTD هي المسؤولة عن بياناتك.</p>
+        <h2>1. المعلومات التي نعالجها</h2>
+        <p>بحسب طريقة استخدامك للتطبيق، قد نعالج ما يلي:</p><ul><li><strong>معلومات الحساب:</strong> الاسم واسم المستخدم والبريد الإلكتروني وصورة الملف الشخصي، ورقم الهاتف وتاريخ الميلاد إن أضفتهما.</li><li><strong>المحتوى الذي ترسله:</strong> صور الفنجان والأسئلة والبطاقات المختارة ونصوص الأحلام والقراءات المُعدّة لك.</li><li><strong>المقهى:</strong> الرسائل التي تكتبها في الغرف والمحادثات الخاصة، والبلاغات، والأشخاص الذين تحظرهم.</li><li><strong>المشتريات:</strong> المنتج والمعاملة وحالة العضوية وسجل الرصيد.</li><li><strong>الدعم:</strong> الطلبات والرسائل التي ترسلها إلينا.</li><li><strong>المعلومات التقنية:</strong> معلومات الجهاز والتطبيق، والنشاط داخل التطبيق، وسجلات الأخطاء والأداء، ومعرّف الإشعارات، ومعرّف الإعلانات، والموقع التقريبي المستنتج من المعلومات التقنية.</li></ul>
+        <h2>2. لماذا نستخدمها</h2>
+        <ul><li>لتشغيل التطبيق وإعداد القراءات التي تطلبها.</li><li>لإدارة حسابك ورصيدك ومشترياتك ومكافآتك.</li><li>لإرسال الإشعارات التي تسمح بها.</li><li>لمنع الاحتيال وإساءة الاستخدام والحوادث الأمنية.</li><li>للرد على طلبات الدعم وتحسين التطبيق.</li><li>للالتزام بالقانون وبقواعد متاجر التطبيقات.</li></ul>
+        <h2>3. الأسس القانونية</h2>
+        <p>نعالج المعلومات لتقديم الخدمة لك (العقد)، وللحفاظ على أمان التطبيق وتحسينه (المصلحة المشروعة)، وللالتزام بالقانون (الالتزام القانوني)، وبإذنك عند الحاجة (الموافقة). يمكنك سحب موافقتك في أي وقت.</p>
+        <h2>4. كيف تُعدّ القراءات</h2>
+        <p>يُرسل المحتوى الذي تقدمه إلى خوادمنا وإلى مزودي الخدمة الذين نستعين بهم لهذا الغرض. وتُنشأ القراءات بمساعدة أنظمة آلية، منها الذكاء الاصطناعي. ننصحك بعدم تضمين معلومات خاصة بأشخاص آخرين في صورك ونصوصك.</p>
+        <h2>5. الإعلانات</h2>
+        <p>قد يعرض التطبيق إعلانات Google AdMob، ومنها إعلانات تمنحك رصيدًا عند مشاهدتها. وقد تعالج Google معرّفات الجهاز وبيانات الإعلانات ومعلومات التفاعل وفق شروط الخصوصية الخاصة بها. وعند الحاجة تُسأل عن خياراتك الإعلانية بشكل منفصل.</p>
+        <h2>6. المدفوعات</h2>
+        <p>تستلم المدفوعات متاجر التطبيقات مثل Google Play. لا نتلقى بيانات بطاقتك الكاملة. نتلقى المنتج والمعاملة وحالة العضوية لتفعيل ما اشتريته.</p>
+        <h2>7. مع من نشاركها</h2>
+        <p>لا نبيع معلوماتك الشخصية. نشاركها بالقدر اللازم فقط مع مزودين من هذه الأنواع:</p><ul><li>Google Firebase: تسجيل الدخول وتخزين البيانات والملفات والإشعارات وقياس الأداء.</li><li>Google AdMob: الإعلانات.</li><li>Google Play وApple وRevenueCat: المشتريات والعضويات.</li><li>مزودون تقنيون نستعين بهم في الاستضافة وإعداد القراءات والدعم.</li></ul><p>وقد نفصح عن المعلومات أيضًا عندما يقتضي القانون ذلك أو لحماية المستخدمين وأمان الخدمة.</p>
+        <h2>8. مدة الاحتفاظ</h2>
+        <p>تُحفظ قراءاتك 60 يومًا ثم تُحذف تلقائيًا. ونحتفظ بالمعلومات الأخرى ما دام حسابك مفتوحًا وبالقدر اللازم للأغراض المذكورة. وقد تُحفظ السجلات المالية وسجلات منع إساءة الاستخدام مدة أطول عندما يقتضي القانون ذلك.</p>
+        <h2>9. حقوقك</h2>
+        <p>بحسب مكان إقامتك، قد يحق لك الاطلاع على معلوماتك أو تصحيحها أو حذفها أو نقلها أو تقييد استخدامها أو الاعتراض عليه. أرسل طلبك إلى <a href="mailto:business@experlize.net">business@experlize.net</a>.</p><p>يمكنك حذف حسابك من التطبيق أو كما هو موضح في صفحة <a href="delete-account.html">حذف الحساب</a>. وإن لم يُرضك ردّنا، فيمكنك التوجه إلى هيئة حماية البيانات في بلدك.</p>
+        <h2>10. الأطفال</h2>
+        <p>لا يستهدف Hocus Pocus الأطفال دون الحد الأدنى لسن الموافقة على الخدمات الرقمية في بلدانهم. ولا نجمع عن علم معلومات شخصية من الأطفال عندما يشترط القانون موافقة الوالدين.</p>
+        <h2>11. الأمان</h2>
+        <p>نتخذ تدابير إدارية وتقنية معقولة لحماية المعلومات. ومع ذلك، لا توجد طريقة نقل عبر الإنترنت أو تخزين إلكتروني آمنة تمامًا.</p>
+        <h2>12. المعالجة خارج بلدك</h2>
+        <p>قد تُعالج معلوماتك في بلدان غير بلدك. وعند الحاجة نستخدم ضمانات مناسبة لنقل البيانات دوليًا.</p>
+        <h2>13. التغييرات</h2>
+        <p>قد نحدّث هذه السياسة عند تغيّر خدماتنا أو الالتزامات القانونية أو قواعد المتاجر. يُنشر النص الساري في هذه الصفحة بتاريخه الجديد.</p>
+        <h2>14. التواصل</h2>
+        <p>Experlize LTD<br>71–75 Shelton Street, Covent Garden, London, WC2H 9JQ, United Kingdom<br>البريد الإلكتروني: <a href="mailto:business@experlize.net">business@experlize.net</a></p>
+      </article>
+      <article class="legal-card" lang="hi" data-title="गोपनीयता नीति | Hocus Pocus" data-description="Hocus Pocus कौन-सी जानकारी क्यों इस्तेमाल करता है और आप अपने अधिकार कैसे इस्तेमाल कर सकते हैं।" data-legal="कानूनी">
+        <span class="eyebrow">अंतिम अपडेट: 25 दिसंबर 2026</span>
+        <h1>गोपनीयता नीति</h1>
+        <p>यह नीति बताती है कि Hocus Pocus मोबाइल ऐप और वेबसाइट इस्तेमाल करने पर Experlize LTD (“हम”) आपकी जानकारी के साथ क्या करती है। आपके डेटा के लिए ज़िम्मेदार कंपनी Experlize LTD है।</p>
+        <h2>1. हम कौन-सी जानकारी लेते हैं</h2>
+        <p>ऐप के इस्तेमाल के अनुसार हम ये जानकारी ले सकते हैं:</p><ul><li><strong>खाते की जानकारी:</strong> नाम, यूज़रनेम, ईमेल पता, प्रोफ़ाइल फ़ोटो और यदि आप जोड़ें तो फ़ोन नंबर और जन्म तिथि।</li><li><strong>आपकी भेजी सामग्री:</strong> प्याले की तस्वीरें, सवाल, चुने हुए कार्ड, सपनों के विवरण और आपके लिए तैयार रीडिंग।</li><li><strong>कैफ़े:</strong> कमरों और निजी बातचीत में लिखे संदेश, शिकायतें और जिन्हें आप ब्लॉक करते हैं।</li><li><strong>खरीदारी:</strong> उत्पाद, लेन-देन, सदस्यता की स्थिति और क्रेडिट का इतिहास।</li><li><strong>सहायता:</strong> हमें भेजे गए अनुरोध और संदेश।</li><li><strong>तकनीकी जानकारी:</strong> डिवाइस और ऐप की जानकारी, ऐप में गतिविधि, त्रुटि और प्रदर्शन के रिकॉर्ड, सूचना पहचानकर्ता, विज्ञापन पहचानकर्ता और तकनीकी जानकारी से मिला अनुमानित स्थान।</li></ul>
+        <h2>2. हम इसका इस्तेमाल क्यों करते हैं</h2>
+        <ul><li>ऐप चलाने और आपकी माँगी रीडिंग तैयार करने के लिए।</li><li>आपका खाता, क्रेडिट, खरीदारी और इनाम संभालने के लिए।</li><li>आपकी अनुमति वाली सूचनाएँ भेजने के लिए।</li><li>धोखाधड़ी, दुरुपयोग और सुरक्षा समस्याएँ रोकने के लिए।</li><li>सहायता अनुरोधों का जवाब देने और ऐप बेहतर बनाने के लिए।</li><li>कानून और ऐप स्टोर के नियमों का पालन करने के लिए।</li></ul>
+        <h2>3. कानूनी आधार</h2>
+        <p>हम जानकारी का इस्तेमाल आपको सेवा देने (अनुबंध), ऐप को सुरक्षित रखने और सुधारने (वैध हित), कानून का पालन करने (कानूनी दायित्व) और ज़रूरत होने पर आपकी अनुमति (सहमति) के आधार पर करते हैं। आप अपनी सहमति कभी भी वापस ले सकते हैं।</p>
+        <h2>4. रीडिंग कैसे तैयार होती हैं</h2>
+        <p>आपकी भेजी सामग्री हमारे सर्वर और इस काम के लिए इस्तेमाल होने वाले सेवा प्रदाताओं को भेजी जाती है। रीडिंग आर्टिफ़िशियल इंटेलिजेंस सहित स्वचालित प्रणालियों की मदद से बनती हैं। हमारी सलाह है कि तस्वीरों और लेख में दूसरों की निजी जानकारी न डालें।</p>
+        <h2>5. विज्ञापन</h2>
+        <p>ऐप में Google AdMob के विज्ञापन दिख सकते हैं, जिनमें देखने पर क्रेडिट देने वाले विज्ञापन भी हैं। Google अपनी गोपनीयता शर्तों के अनुसार डिवाइस पहचानकर्ता, विज्ञापन डेटा और गतिविधि की जानकारी इस्तेमाल कर सकता है। जहाँ ज़रूरी हो, विज्ञापन से जुड़ी आपकी पसंद अलग से पूछी जाती है।</p>
+        <h2>6. भुगतान</h2>
+        <p>भुगतान Google Play जैसे ऐप स्टोर लेते हैं। हमें आपके कार्ड की पूरी जानकारी नहीं मिलती। आपकी खरीदी चीज़ चालू करने के लिए हमें उत्पाद, लेन-देन और सदस्यता की स्थिति मिलती है।</p>
+        <h2>7. हम इसे किससे साझा करते हैं</h2>
+        <p>हम आपकी निजी जानकारी नहीं बेचते। हम इसे केवल ज़रूरत भर इन सेवा प्रदाताओं से साझा करते हैं:</p><ul><li>Google Firebase: साइन-इन, डेटा और फ़ाइल स्टोरेज, सूचनाएँ और प्रदर्शन मापन।</li><li>Google AdMob: विज्ञापन।</li><li>Google Play, Apple और RevenueCat: खरीदारी और सदस्यता।</li><li>होस्टिंग, रीडिंग तैयार करने और सहायता के लिए तकनीकी सेवा प्रदाता।</li></ul><p>कानून की माँग पर या उपयोगकर्ताओं और सेवा की सुरक्षा के लिए भी हम जानकारी दे सकते हैं।</p>
+        <h2>8. हम इसे कितने समय रखते हैं</h2>
+        <p>आपकी रीडिंग 60 दिन रखी जाती हैं, फिर अपने आप हट जाती हैं। बाकी जानकारी हम खाता खुला रहने तक और ऊपर बताए उद्देश्यों की ज़रूरत तक रखते हैं। वित्तीय और दुरुपयोग रोकने वाले रिकॉर्ड कानून की ज़रूरत पर ज़्यादा समय रखे जा सकते हैं।</p>
+        <h2>9. आपके अधिकार</h2>
+        <p>आप जहाँ रहते हैं उसके अनुसार आपको अपनी जानकारी देखने, सुधारने, हटाने, स्थानांतरित करने, उसके इस्तेमाल को सीमित करने और उस पर आपत्ति करने का अधिकार हो सकता है। अपना अनुरोध <a href="mailto:business@experlize.net">business@experlize.net</a> पर भेजें।</p><p>आप अपना खाता ऐप से या <a href="delete-account.html">खाता हटाएँ</a> पेज पर बताए तरीके से हटा सकते हैं। यदि हमारे जवाब से आप संतुष्ट नहीं हैं, तो अपने देश के डेटा संरक्षण प्राधिकरण से संपर्क कर सकते हैं।</p>
+        <h2>10. बच्चे</h2>
+        <p>Hocus Pocus उन बच्चों के लिए नहीं है जिनकी उम्र अपने देश में डिजिटल सेवाओं की सहमति देने की न्यूनतम उम्र से कम है। जहाँ कानूनन माता-पिता की सहमति ज़रूरी है, वहाँ हम जानबूझकर बच्चों की निजी जानकारी नहीं लेते।</p>
+        <h2>11. सुरक्षा</h2>
+        <p>हम जानकारी की सुरक्षा के लिए उचित प्रशासनिक और तकनीकी उपाय करते हैं। फिर भी इंटरनेट से भेजने या इलेक्ट्रॉनिक रूप से रखने का कोई तरीका पूरी तरह सुरक्षित नहीं है।</p>
+        <h2>12. दूसरे देशों में प्रोसेसिंग</h2>
+        <p>आपकी जानकारी आपके देश से बाहर भी प्रोसेस हो सकती है। ज़रूरत होने पर हम अंतरराष्ट्रीय स्थानांतरण के लिए उचित सुरक्षा उपाय अपनाते हैं।</p>
+        <h2>13. बदलाव</h2>
+        <p>हमारी सेवाएँ, कानूनी दायित्व या स्टोर के नियम बदलने पर हम यह नीति अपडेट कर सकते हैं। मौजूदा पाठ नई तारीख के साथ इसी पेज पर प्रकाशित होता है।</p>
+        <h2>14. संपर्क</h2>
+        <p>Experlize LTD<br>71–75 Shelton Street, Covent Garden, London, WC2H 9JQ, United Kingdom<br>ईमेल: <a href="mailto:business@experlize.net">business@experlize.net</a></p>
+      </article>
+      <article class="legal-card" lang="es" data-title="Política de privacidad | Hocus Pocus" data-description="Qué información trata Hocus Pocus, por qué y cómo puedes ejercer tus derechos." data-legal="Legal">
+        <span class="eyebrow">Última actualización: 25 de diciembre de 2026</span>
+        <h1>Política de privacidad</h1>
+        <p>Esta política explica cómo Experlize LTD («nosotros») trata la información cuando usas la aplicación móvil y el sitio web de Hocus Pocus. Experlize LTD es la empresa responsable de tus datos.</p>
+        <h2>1. Información que tratamos</h2>
+        <p>Según cómo uses la app, podemos tratar:</p><ul><li><strong>Datos de la cuenta:</strong> nombre, nombre de usuario, correo electrónico, foto de perfil y, si los añades, teléfono y fecha de nacimiento.</li><li><strong>Contenido que envías:</strong> fotos de la taza, preguntas, cartas elegidas, textos de sueños y las lecturas preparadas para ti.</li><li><strong>Café:</strong> los mensajes que escribes en salas y conversaciones privadas, las denuncias y las personas que bloqueas.</li><li><strong>Compras:</strong> producto, transacción, estado de la membresía e historial de créditos.</li><li><strong>Soporte:</strong> las solicitudes y mensajes que nos envías.</li><li><strong>Información técnica:</strong> datos del dispositivo y de la app, actividad en la app, registros de errores y rendimiento, identificador de notificaciones, identificador de publicidad y ubicación aproximada obtenida de datos técnicos.</li></ul>
+        <h2>2. Para qué la usamos</h2>
+        <ul><li>Para que la app funcione y preparar las lecturas que pides.</li><li>Para gestionar tu cuenta, créditos, compras y recompensas.</li><li>Para enviar las notificaciones que permites.</li><li>Para prevenir fraudes, abusos e incidentes de seguridad.</li><li>Para responder a las solicitudes de soporte y mejorar la app.</li><li>Para cumplir la ley y las normas de las tiendas de apps.</li></ul>
+        <h2>3. Bases legales</h2>
+        <p>Tratamos la información para prestarte el servicio (contrato), mantener la app segura y mejorarla (interés legítimo), cumplir la ley (obligación legal) y, cuando hace falta, con tu permiso (consentimiento). Puedes retirar tu consentimiento en cualquier momento.</p>
+        <h2>4. Cómo se preparan las lecturas</h2>
+        <p>El contenido que envías se transmite a nuestros servidores y a los proveedores que usamos para este fin. Las lecturas se crean con ayuda de sistemas automatizados, incluida la inteligencia artificial. Te recomendamos no incluir datos privados de otras personas en tus fotos y textos.</p>
+        <h2>5. Publicidad</h2>
+        <p>La app puede mostrar anuncios de Google AdMob, incluidos anuncios que dan créditos al verlos. Google puede tratar identificadores del dispositivo, datos publicitarios e información de interacción según sus propias condiciones de privacidad. Donde sea necesario, se te preguntan aparte tus preferencias de publicidad.</p>
+        <h2>6. Pagos</h2>
+        <p>Los pagos los cobran tiendas de apps como Google Play. No recibimos los datos completos de tu tarjeta. Recibimos el producto, la transacción y el estado de la membresía necesarios para activar lo que compraste.</p>
+        <h2>7. Con quién la compartimos</h2>
+        <p>No vendemos tu información personal. Solo la compartimos, en la medida necesaria, con proveedores de este tipo:</p><ul><li>Google Firebase: inicio de sesión, almacenamiento de datos y archivos, notificaciones y medición del rendimiento.</li><li>Google AdMob: publicidad.</li><li>Google Play, Apple y RevenueCat: compras y membresías.</li><li>Proveedores técnicos que usamos para alojamiento, preparación de lecturas y soporte.</li></ul><p>También podemos revelar información cuando la ley lo exija o para proteger a los usuarios y la seguridad del servicio.</p>
+        <h2>8. Cuánto tiempo la guardamos</h2>
+        <p>Tus lecturas se guardan 60 días y luego se eliminan automáticamente. Conservamos el resto de la información mientras tu cuenta esté abierta y el tiempo necesario para los fines anteriores. Los registros financieros y de prevención de abusos pueden guardarse más tiempo cuando la ley lo exija.</p>
+        <h2>9. Tus derechos</h2>
+        <p>Según dónde vivas, puedes tener derecho a acceder a tu información, corregirla, eliminarla, trasladarla o limitar su uso, y a oponerte a él. Envía tu solicitud a <a href="mailto:business@experlize.net">business@experlize.net</a>.</p><p>Puedes eliminar tu cuenta en la app o como se explica en la página <a href="delete-account.html">Eliminar cuenta</a>. Si nuestra respuesta no te satisface, puedes acudir a la autoridad de protección de datos de tu país.</p>
+        <h2>10. Menores</h2>
+        <p>Hocus Pocus no está dirigida a menores que no alcancen la edad mínima para dar su consentimiento a servicios digitales en su país. No recopilamos a sabiendas datos personales de menores cuando la ley exige el consentimiento de sus padres.</p>
+        <h2>11. Seguridad</h2>
+        <p>Aplicamos medidas administrativas y técnicas razonables para proteger la información. Ningún método de transmisión por internet ni de almacenamiento electrónico es completamente seguro.</p>
+        <h2>12. Tratamiento internacional</h2>
+        <p>Tu información puede tratarse en países distintos del tuyo. Cuando es necesario, usamos garantías adecuadas para las transferencias internacionales.</p>
+        <h2>13. Cambios</h2>
+        <p>Podemos actualizar esta política cuando cambien nuestros servicios, las obligaciones legales o las normas de las tiendas. El texto vigente se publica en esta página con su nueva fecha.</p>
+        <h2>14. Contacto</h2>
+        <p>Experlize LTD<br>71–75 Shelton Street, Covent Garden, London, WC2H 9JQ, United Kingdom<br>Correo: <a href="mailto:business@experlize.net">business@experlize.net</a></p>
+      </article>
+      <article class="legal-card" lang="pt" data-title="Política de privacidade | Hocus Pocus" data-description="Quais informações o Hocus Pocus trata, por quê e como você pode exercer seus direitos." data-legal="Legal">
+        <span class="eyebrow">Última atualização: 25 de dezembro de 2026</span>
+        <h1>Política de privacidade</h1>
+        <p>Esta política explica como a Experlize LTD (“nós”) trata as informações quando você usa o aplicativo e o site do Hocus Pocus. A Experlize LTD é a empresa responsável pelos seus dados.</p>
+        <h2>1. Informações que tratamos</h2>
+        <p>Dependendo de como você usa o app, podemos tratar:</p><ul><li><strong>Dados da conta:</strong> nome, nome de usuário, e-mail, foto de perfil e, se você adicionar, telefone e data de nascimento.</li><li><strong>Conteúdo que você envia:</strong> fotos da xícara, perguntas, cartas escolhidas, textos de sonhos e as leituras preparadas para você.</li><li><strong>Café:</strong> mensagens que você escreve em salas e conversas privadas, denúncias e pessoas que você bloqueia.</li><li><strong>Compras:</strong> produto, transação, situação da assinatura e histórico de créditos.</li><li><strong>Suporte:</strong> pedidos e mensagens que você nos envia.</li><li><strong>Informações técnicas:</strong> dados do dispositivo e do app, atividade no app, registros de erros e desempenho, identificador de notificações, identificador de publicidade e localização aproximada obtida de dados técnicos.</li></ul>
+        <h2>2. Para que usamos</h2>
+        <ul><li>Para fazer o app funcionar e preparar as leituras que você pede.</li><li>Para gerenciar sua conta, créditos, compras e recompensas.</li><li>Para enviar as notificações que você permite.</li><li>Para prevenir fraudes, abusos e incidentes de segurança.</li><li>Para responder aos pedidos de suporte e melhorar o app.</li><li>Para cumprir a lei e as regras das lojas de apps.</li></ul>
+        <h2>3. Bases legais</h2>
+        <p>Tratamos as informações para prestar o serviço a você (contrato), manter o app seguro e melhorá-lo (interesse legítimo), cumprir a lei (obrigação legal) e, quando necessário, com a sua permissão (consentimento). Você pode retirar o consentimento a qualquer momento.</p>
+        <h2>4. Como as leituras são preparadas</h2>
+        <p>O conteúdo que você envia é transmitido aos nossos servidores e aos prestadores de serviço que usamos para isso. As leituras são criadas com a ajuda de sistemas automatizados, incluindo inteligência artificial. Recomendamos não incluir dados privados de outras pessoas nas suas fotos e textos.</p>
+        <h2>5. Publicidade</h2>
+        <p>O app pode mostrar anúncios do Google AdMob, inclusive anúncios que dão créditos quando assistidos. O Google pode tratar identificadores do dispositivo, dados de publicidade e informações de interação conforme seus próprios termos de privacidade. Onde for necessário, suas escolhas de publicidade são perguntadas à parte.</p>
+        <h2>6. Pagamentos</h2>
+        <p>Os pagamentos são recebidos por lojas de apps como o Google Play. Não recebemos os dados completos do seu cartão. Recebemos o produto, a transação e a situação da assinatura necessários para liberar o que você comprou.</p>
+        <h2>7. Com quem compartilhamos</h2>
+        <p>Não vendemos suas informações pessoais. Compartilhamos apenas o necessário com prestadores destes tipos:</p><ul><li>Google Firebase: login, armazenamento de dados e arquivos, notificações e medição de desempenho.</li><li>Google AdMob: publicidade.</li><li>Google Play, Apple e RevenueCat: compras e assinaturas.</li><li>Prestadores técnicos que usamos para hospedagem, preparação das leituras e suporte.</li></ul><p>Também podemos divulgar informações quando a lei exigir ou para proteger os usuários e a segurança do serviço.</p>
+        <h2>8. Por quanto tempo guardamos</h2>
+        <p>Suas leituras ficam guardadas por 60 dias e depois são excluídas automaticamente. Mantemos as demais informações enquanto sua conta estiver aberta e pelo tempo necessário para os fins acima. Registros financeiros e de prevenção de abusos podem ser guardados por mais tempo quando a lei exigir.</p>
+        <h2>9. Seus direitos</h2>
+        <p>Dependendo de onde você mora, você pode ter o direito de acessar, corrigir, excluir, transferir ou restringir o uso das suas informações e de se opor a esse uso. Envie seu pedido para <a href="mailto:business@experlize.net">business@experlize.net</a>.</p><p>Você pode excluir sua conta no app ou como explicado na página <a href="delete-account.html">Excluir conta</a>. Se não ficar satisfeito com a nossa resposta, você pode procurar a autoridade de proteção de dados do seu país.</p>
+        <h2>10. Crianças</h2>
+        <p>O Hocus Pocus não se destina a crianças abaixo da idade mínima para consentir com serviços digitais em seu país. Não coletamos conscientemente dados pessoais de crianças quando a lei exige o consentimento dos pais.</p>
+        <h2>11. Segurança</h2>
+        <p>Usamos medidas administrativas e técnicas razoáveis para proteger as informações. Nenhum método de transmissão pela internet ou de armazenamento eletrônico é totalmente seguro.</p>
+        <h2>12. Tratamento internacional</h2>
+        <p>Suas informações podem ser tratadas em países diferentes do seu. Quando necessário, usamos garantias adequadas para transferências internacionais.</p>
+        <h2>13. Mudanças</h2>
+        <p>Podemos atualizar esta política quando nossos serviços, as obrigações legais ou as regras das lojas mudarem. O texto vigente é publicado nesta página com a nova data.</p>
+        <h2>14. Contato</h2>
+        <p>Experlize LTD<br>71–75 Shelton Street, Covent Garden, London, WC2H 9JQ, United Kingdom<br>E-mail: <a href="mailto:business@experlize.net">business@experlize.net</a></p>
+      </article>
+      <article class="legal-card" lang="de" data-title="Datenschutzerklärung | Hocus Pocus" data-description="Welche Daten Hocus Pocus verarbeitet, warum, und wie du deine Rechte nutzt." data-legal="Rechtliches">
+        <span class="eyebrow">Zuletzt aktualisiert: 25. Dezember 2026</span>
+        <h1>Datenschutzerklärung</h1>
+        <p>Diese Erklärung beschreibt, wie Experlize LTD („wir“) Daten verarbeitet, wenn du die App und die Website von Hocus Pocus nutzt. Verantwortlich für deine Daten ist Experlize LTD.</p>
+        <h2>1. Welche Daten wir verarbeiten</h2>
+        <p>Je nachdem, wie du die App nutzt, können wir Folgendes verarbeiten:</p><ul><li><strong>Kontodaten:</strong> Name, Nutzername, E-Mail-Adresse, Profilfoto und, falls du sie angibst, Telefonnummer und Geburtsdatum.</li><li><strong>Inhalte, die du sendest:</strong> Fotos deiner Tasse, Fragen, gewählte Karten, Traumtexte und die für dich erstellten Deutungen.</li><li><strong>Café:</strong> Nachrichten in Räumen und privaten Unterhaltungen, Meldungen und Personen, die du blockierst.</li><li><strong>Käufe:</strong> Produkt, Transaktion, Status der Mitgliedschaft und Credit-Verlauf.</li><li><strong>Support:</strong> Anfragen und Nachrichten, die du uns sendest.</li><li><strong>Technische Daten:</strong> Angaben zu Gerät und App, Aktivität in der App, Fehler- und Leistungsprotokolle, Kennung für Mitteilungen, Werbe-ID und ein ungefährer Standort, der sich aus technischen Daten ergibt.</li></ul>
+        <h2>2. Wofür wir sie nutzen</h2>
+        <ul><li>Um die App zu betreiben und die gewünschten Deutungen zu erstellen.</li><li>Um dein Konto, Credits, Käufe und Belohnungen zu verwalten.</li><li>Um Mitteilungen zu senden, die du erlaubst.</li><li>Um Betrug, Missbrauch und Sicherheitsvorfälle zu verhindern.</li><li>Um Supportanfragen zu beantworten und die App zu verbessern.</li><li>Um Gesetze und die Regeln der App-Stores einzuhalten.</li></ul>
+        <h2>3. Rechtsgrundlagen</h2>
+        <p>Wir verarbeiten Daten, um dir den Dienst bereitzustellen (Vertrag), die App sicher zu halten und zu verbessern (berechtigtes Interesse), Gesetze einzuhalten (rechtliche Verpflichtung) und, wo nötig, mit deiner Erlaubnis (Einwilligung). Deine Einwilligung kannst du jederzeit widerrufen.</p>
+        <h2>4. Wie Deutungen entstehen</h2>
+        <p>Was du sendest, geht an unsere Server und an die Dienstleister, die wir dafür nutzen. Die Deutungen entstehen mithilfe automatisierter Systeme, darunter künstliche Intelligenz. Wir empfehlen, in Fotos und Texten keine privaten Daten anderer Personen zu verwenden.</p>
+        <h2>5. Werbung</h2>
+        <p>Die App kann Werbung von Google AdMob zeigen, auch Werbung, für deren Ansehen du Credits bekommst. Google kann Gerätekennungen, Werbedaten und Interaktionen nach den eigenen Datenschutzbestimmungen verarbeiten. Wo nötig, wirst du gesondert nach deinen Werbeeinstellungen gefragt.</p>
+        <h2>6. Zahlungen</h2>
+        <p>Zahlungen laufen über App-Stores wie Google Play. Wir erhalten deine vollständigen Kartendaten nicht. Wir erhalten Produkt, Transaktion und Status der Mitgliedschaft, um deinen Kauf freizuschalten.</p>
+        <h2>7. Mit wem wir Daten teilen</h2>
+        <p>Wir verkaufen deine personenbezogenen Daten nicht. Wir teilen sie nur soweit nötig mit Dienstleistern dieser Art:</p><ul><li>Google Firebase: Anmeldung, Speicherung von Daten und Dateien, Mitteilungen und Leistungsmessung.</li><li>Google AdMob: Werbung.</li><li>Google Play, Apple und RevenueCat: Käufe und Mitgliedschaften.</li><li>Technische Dienstleister für Hosting, das Erstellen der Deutungen und Support.</li></ul><p>Wir können Daten auch weitergeben, wenn das Gesetz es verlangt oder um Nutzer und die Sicherheit des Dienstes zu schützen.</p>
+        <h2>8. Wie lange wir Daten speichern</h2>
+        <p>Deine Deutungen werden 60 Tage gespeichert und dann automatisch gelöscht. Andere Daten behalten wir, solange dein Konto besteht und wie es für die genannten Zwecke nötig ist. Finanzunterlagen und Daten zur Missbrauchsabwehr können länger gespeichert werden, wenn das Gesetz es verlangt.</p>
+        <h2>9. Deine Rechte</h2>
+        <p>Je nach Wohnort kannst du das Recht haben, deine Daten einzusehen, zu berichtigen, zu löschen, zu übertragen oder ihre Nutzung einzuschränken und ihr zu widersprechen. Sende deine Anfrage an <a href="mailto:business@experlize.net">business@experlize.net</a>.</p><p>Du kannst dein Konto in der App löschen oder wie auf der Seite <a href="delete-account.html">Konto löschen</a> beschrieben. Bist du mit unserer Antwort nicht zufrieden, kannst du dich an die Datenschutzbehörde deines Landes wenden.</p>
+        <h2>10. Kinder</h2>
+        <p>Hocus Pocus richtet sich nicht an Kinder unter dem Mindestalter, in dem sie in ihrem Land digitalen Diensten zustimmen können. Wir erheben nicht wissentlich personenbezogene Daten von Kindern, wenn die Zustimmung der Eltern gesetzlich nötig ist.</p>
+        <h2>11. Sicherheit</h2>
+        <p>Wir schützen Daten mit angemessenen organisatorischen und technischen Maßnahmen. Keine Übertragung im Internet und keine elektronische Speicherung ist vollkommen sicher.</p>
+        <h2>12. Verarbeitung im Ausland</h2>
+        <p>Deine Daten können in anderen Ländern als deinem eigenen verarbeitet werden. Wo nötig, nutzen wir geeignete Garantien für internationale Übermittlungen.</p>
+        <h2>13. Änderungen</h2>
+        <p>Wir können diese Erklärung aktualisieren, wenn sich unsere Dienste, rechtliche Pflichten oder die Regeln der Stores ändern. Der gültige Text steht mit neuem Datum auf dieser Seite.</p>
+        <h2>14. Kontakt</h2>
+        <p>Experlize LTD<br>71–75 Shelton Street, Covent Garden, London, WC2H 9JQ, United Kingdom<br>E-Mail: <a href="mailto:business@experlize.net">business@experlize.net</a></p>
+      </article>
+      <article class="legal-card" lang="fr" data-title="Politique de confidentialité | Hocus Pocus" data-description="Les informations que Hocus Pocus traite, pourquoi, et comment exercer tes droits." data-legal="Mentions légales">
+        <span class="eyebrow">Dernière mise à jour : 25 décembre 2026</span>
+        <h1>Politique de confidentialité</h1>
+        <p>Cette politique explique comment Experlize LTD (« nous ») traite les informations quand tu utilises l’application mobile et le site Hocus Pocus. Experlize LTD est la société responsable de tes données.</p>
+        <h2>1. Informations que nous traitons</h2>
+        <p>Selon ton utilisation de l’app, nous pouvons traiter :</p><ul><li><strong>Informations du compte :</strong> nom, nom d’utilisateur, adresse e-mail, photo de profil et, si tu les ajoutes, numéro de téléphone et date de naissance.</li><li><strong>Contenu que tu envoies :</strong> photos de ta tasse, questions, cartes choisies, textes de rêves et lectures préparées pour toi.</li><li><strong>Café :</strong> messages écrits dans les salons et les conversations privées, signalements et personnes que tu bloques.</li><li><strong>Achats :</strong> produit, transaction, état de l’abonnement et historique des crédits.</li><li><strong>Assistance :</strong> demandes et messages que tu nous envoies.</li><li><strong>Informations techniques :</strong> données sur l’appareil et l’app, activité dans l’app, journaux d’erreurs et de performance, identifiant de notification, identifiant publicitaire et position approximative déduite de données techniques.</li></ul>
+        <h2>2. Pourquoi nous les utilisons</h2>
+        <ul><li>Pour faire fonctionner l’app et préparer les lectures que tu demandes.</li><li>Pour gérer ton compte, tes crédits, tes achats et tes récompenses.</li><li>Pour envoyer les notifications que tu autorises.</li><li>Pour prévenir la fraude, les abus et les incidents de sécurité.</li><li>Pour répondre aux demandes d’assistance et améliorer l’app.</li><li>Pour respecter la loi et les règles des boutiques d’applications.</li></ul>
+        <h2>3. Bases légales</h2>
+        <p>Nous traitons les informations pour te fournir le service (contrat), garder l’app sûre et l’améliorer (intérêt légitime), respecter la loi (obligation légale) et, si nécessaire, avec ton accord (consentement). Tu peux retirer ton consentement à tout moment.</p>
+        <h2>4. Comment les lectures sont préparées</h2>
+        <p>Le contenu que tu envoies est transmis à nos serveurs et aux prestataires que nous utilisons pour cela. Les lectures sont créées à l’aide de systèmes automatisés, dont l’intelligence artificielle. Nous te conseillons de ne pas inclure d’informations privées sur d’autres personnes dans tes photos et tes textes.</p>
+        <h2>5. Publicité</h2>
+        <p>L’app peut afficher des publicités Google AdMob, y compris des publicités qui donnent des crédits quand tu les regardes. Google peut traiter des identifiants d’appareil, des données publicitaires et des informations d’interaction selon ses propres règles de confidentialité. Si nécessaire, tes choix publicitaires te sont demandés séparément.</p>
+        <h2>6. Paiements</h2>
+        <p>Les paiements sont encaissés par des boutiques d’applications comme Google Play. Nous ne recevons pas les données complètes de ta carte. Nous recevons le produit, la transaction et l’état de l’abonnement nécessaires pour activer ton achat.</p>
+        <h2>7. Avec qui nous les partageons</h2>
+        <p>Nous ne vendons pas tes informations personnelles. Nous les partageons uniquement si nécessaire avec ce type de prestataires :</p><ul><li>Google Firebase : connexion, stockage de données et de fichiers, notifications et mesure de performance.</li><li>Google AdMob : publicité.</li><li>Google Play, Apple et RevenueCat : achats et abonnements.</li><li>Prestataires techniques pour l’hébergement, la préparation des lectures et l’assistance.</li></ul><p>Nous pouvons aussi communiquer des informations si la loi l’exige ou pour protéger les utilisateurs et la sécurité du service.</p>
+        <h2>8. Durée de conservation</h2>
+        <p>Tes lectures sont gardées 60 jours, puis supprimées automatiquement. Nous gardons les autres informations tant que ton compte est ouvert et aussi longtemps que nécessaire pour les usages ci-dessus. Les documents financiers et les données de prévention des abus peuvent être gardés plus longtemps si la loi l’exige.</p>
+        <h2>9. Tes droits</h2>
+        <p>Selon ton lieu de résidence, tu peux avoir le droit de consulter, corriger, supprimer, transférer ou limiter l’utilisation de tes informations, et de t’y opposer. Envoie ta demande à <a href="mailto:business@experlize.net">business@experlize.net</a>.</p><p>Tu peux supprimer ton compte dans l’app ou comme expliqué sur la page <a href="delete-account.html">Supprimer le compte</a>. Si notre réponse ne te convient pas, tu peux t’adresser à l’autorité de protection des données de ton pays.</p>
+        <h2>10. Enfants</h2>
+        <p>Hocus Pocus ne s’adresse pas aux enfants qui n’ont pas l’âge minimum pour consentir aux services numériques dans leur pays. Nous ne collectons pas sciemment de données personnelles d’enfants lorsque la loi exige l’accord des parents.</p>
+        <h2>11. Sécurité</h2>
+        <p>Nous appliquons des mesures administratives et techniques raisonnables pour protéger les informations. Aucune transmission par internet ni aucun stockage électronique n’est totalement sûr.</p>
+        <h2>12. Traitement international</h2>
+        <p>Tes informations peuvent être traitées dans d’autres pays que le tien. Si nécessaire, nous utilisons des garanties adaptées aux transferts internationaux.</p>
+        <h2>13. Modifications</h2>
+        <p>Nous pouvons mettre à jour cette politique quand nos services, nos obligations légales ou les règles des boutiques changent. Le texte en vigueur est publié sur cette page avec sa nouvelle date.</p>
+        <h2>14. Contact</h2>
+        <p>Experlize LTD<br>71–75 Shelton Street, Covent Garden, London, WC2H 9JQ, United Kingdom<br>E-mail : <a href="mailto:business@experlize.net">business@experlize.net</a></p>
+      </article>
+      <article class="legal-card" lang="id" data-title="Kebijakan privasi | Hocus Pocus" data-description="Informasi apa yang diproses Hocus Pocus, alasannya, dan cara memakai hakmu." data-legal="Legal">
+        <span class="eyebrow">Terakhir diperbarui: 25 Desember 2026</span>
+        <h1>Kebijakan privasi</h1>
+        <p>Kebijakan ini menjelaskan cara Experlize LTD (“kami”) memproses informasi saat kamu memakai aplikasi seluler dan situs Hocus Pocus. Experlize LTD adalah perusahaan yang bertanggung jawab atas datamu.</p>
+        <h2>1. Informasi yang kami proses</h2>
+        <p>Tergantung cara kamu memakai aplikasi, kami dapat memproses:</p><ul><li><strong>Informasi akun:</strong> nama, nama pengguna, alamat email, foto profil, serta nomor telepon dan tanggal lahir jika kamu menambahkannya.</li><li><strong>Konten yang kamu kirim:</strong> foto cangkir, pertanyaan, kartu yang dipilih, teks mimpi, dan bacaan yang disiapkan untukmu.</li><li><strong>Kafe:</strong> pesan yang kamu tulis di ruang dan percakapan pribadi, laporan, serta orang yang kamu blokir.</li><li><strong>Pembelian:</strong> produk, transaksi, status keanggotaan, dan riwayat kredit.</li><li><strong>Dukungan:</strong> permintaan dan pesan yang kamu kirim kepada kami.</li><li><strong>Informasi teknis:</strong> informasi perangkat dan aplikasi, aktivitas di aplikasi, catatan kesalahan dan kinerja, pengenal notifikasi, pengenal iklan, dan perkiraan lokasi dari informasi teknis.</li></ul>
+        <h2>2. Alasan kami memakainya</h2>
+        <ul><li>Untuk menjalankan aplikasi dan menyiapkan bacaan yang kamu minta.</li><li>Untuk mengelola akun, kredit, pembelian, dan hadiahmu.</li><li>Untuk mengirim notifikasi yang kamu izinkan.</li><li>Untuk mencegah penipuan, penyalahgunaan, dan masalah keamanan.</li><li>Untuk menjawab permintaan dukungan dan memperbaiki aplikasi.</li><li>Untuk mematuhi hukum dan aturan toko aplikasi.</li></ul>
+        <h2>3. Dasar hukum</h2>
+        <p>Kami memproses informasi untuk memberi layanan kepadamu (kontrak), menjaga dan memperbaiki aplikasi (kepentingan yang sah), mematuhi hukum (kewajiban hukum), dan bila diperlukan dengan izinmu (persetujuan). Kamu bisa menarik persetujuanmu kapan saja.</p>
+        <h2>4. Cara bacaan disiapkan</h2>
+        <p>Konten yang kamu kirim diteruskan ke server kami dan penyedia layanan yang kami pakai untuk itu. Bacaan dibuat dengan bantuan sistem otomatis, termasuk kecerdasan buatan. Sebaiknya jangan sertakan informasi pribadi orang lain dalam foto dan teksmu.</p>
+        <h2>5. Iklan</h2>
+        <p>Aplikasi dapat menampilkan iklan Google AdMob, termasuk iklan yang memberi kredit saat ditonton. Google dapat memproses pengenal perangkat, data iklan, dan informasi interaksi menurut ketentuan privasinya sendiri. Bila diperlukan, pilihan iklanmu ditanyakan secara terpisah.</p>
+        <h2>6. Pembayaran</h2>
+        <p>Pembayaran diterima oleh toko aplikasi seperti Google Play. Kami tidak menerima data kartumu secara lengkap. Kami menerima produk, transaksi, dan status keanggotaan yang diperlukan untuk membuka pembelianmu.</p>
+        <h2>7. Dengan siapa kami membagikannya</h2>
+        <p>Kami tidak menjual informasi pribadimu. Kami hanya membagikannya seperlunya kepada penyedia berikut:</p><ul><li>Google Firebase: proses masuk, penyimpanan data dan berkas, notifikasi, dan pengukuran kinerja.</li><li>Google AdMob: iklan.</li><li>Google Play, Apple, dan RevenueCat: pembelian dan keanggotaan.</li><li>Penyedia teknis untuk hosting, penyiapan bacaan, dan dukungan.</li></ul><p>Kami juga dapat mengungkapkan informasi jika diwajibkan hukum atau untuk melindungi pengguna dan keamanan layanan.</p>
+        <h2>8. Berapa lama kami menyimpannya</h2>
+        <p>Bacaanmu disimpan 60 hari, lalu dihapus otomatis. Informasi lain kami simpan selama akunmu terbuka dan selama diperlukan untuk tujuan di atas. Catatan keuangan dan pencegahan penyalahgunaan dapat disimpan lebih lama jika diwajibkan hukum.</p>
+        <h2>9. Hakmu</h2>
+        <p>Tergantung tempat tinggalmu, kamu mungkin berhak mengakses, memperbaiki, menghapus, memindahkan, atau membatasi penggunaan informasimu, serta menolaknya. Kirim permintaanmu ke <a href="mailto:business@experlize.net">business@experlize.net</a>.</p><p>Kamu bisa menghapus akun di aplikasi atau seperti dijelaskan di halaman <a href="delete-account.html">Hapus akun</a>. Jika kamu tidak puas dengan jawaban kami, kamu bisa menghubungi otoritas perlindungan data di negaramu.</p>
+        <h2>10. Anak-anak</h2>
+        <p>Hocus Pocus tidak ditujukan untuk anak di bawah usia minimum untuk menyetujui layanan digital di negaranya. Kami tidak dengan sengaja mengumpulkan informasi pribadi anak jika persetujuan orang tua diwajibkan hukum.</p>
+        <h2>11. Keamanan</h2>
+        <p>Kami memakai langkah administratif dan teknis yang wajar untuk melindungi informasi. Tidak ada cara pengiriman lewat internet atau penyimpanan elektronik yang sepenuhnya aman.</p>
+        <h2>12. Pemrosesan di negara lain</h2>
+        <p>Informasimu dapat diproses di negara selain negaramu. Bila diperlukan, kami memakai perlindungan yang sesuai untuk transfer internasional.</p>
+        <h2>13. Perubahan</h2>
+        <p>Kami dapat memperbarui kebijakan ini jika layanan kami, kewajiban hukum, atau aturan toko berubah. Teks yang berlaku diterbitkan di halaman ini dengan tanggal baru.</p>
+        <h2>14. Kontak</h2>
+        <p>Experlize LTD<br>71–75 Shelton Street, Covent Garden, London, WC2H 9JQ, United Kingdom<br>Email: <a href="mailto:business@experlize.net">business@experlize.net</a></p>
       </article>
       </main>
     </div>

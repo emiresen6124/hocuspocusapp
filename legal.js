@@ -1,31 +1,21 @@
-/* Language of the legal pages. They exist in Turkish and English; every other language shows English.
+/* Language of the legal pages. Every page holds its text in all nine languages and shows one.
    Loaded in <head>, so the right text is there from the start. */
-(function () {
-  const root = document.documentElement;
-  let language = "en";
-  try {
-    const saved = new URLSearchParams(location.search).get("lang") || localStorage.getItem("hocusLanguage") || navigator.language;
-    if (saved.toLowerCase().startsWith("tr")) language = "tr";
-  } catch (error) { /* Storage is optional. */ }
+(() => {
+  'use strict';
+  const menu = window.HOCUS_LANGUAGE;
 
-  function apply() {
-    root.lang = language;
+  function setLanguage(language) {
+    menu.show(language);
     const article = document.querySelector('.legal-card[lang="' + language + '"]');
-    if (article) document.title = article.dataset.title;
-    document.querySelectorAll("[data-legal-language]").forEach((button) => {
-      button.setAttribute("aria-pressed", String(button.dataset.legalLanguage === language));
-    });
+    if (!article) return;
+    document.title = article.dataset.title;
+    document.querySelector('meta[name="description"]').content = article.dataset.description;
+    document.querySelector('.legal-nav').setAttribute('aria-label', article.dataset.legal);
   }
 
-  apply();
-  document.addEventListener("DOMContentLoaded", () => {
-    apply();
-    document.querySelectorAll("[data-legal-language]").forEach((button) => {
-      button.addEventListener("click", () => {
-        language = button.dataset.legalLanguage;
-        try { localStorage.setItem("hocusLanguage", language); } catch (error) { /* Storage is optional. */ }
-        apply();
-      });
-    });
-  });
+  const start = menu.preferred();
+  setLanguage(start.language);
+  if (start.fromAddress) menu.save(start.language);
+  document.addEventListener('DOMContentLoaded', () => setLanguage(document.documentElement.lang));
+  document.addEventListener('hocus:language', event => setLanguage(event.detail));
 })();

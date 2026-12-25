@@ -8,7 +8,7 @@ const backwardKey = () => document.documentElement.dir === 'rtl' ? 'ArrowRight' 
   'use strict';
   const dictionaries = window.HOCUS_I18N;
   if (!dictionaries) return;
-  const languageSelect = document.getElementById('language');
+  const languageMenu = window.HOCUS_LANGUAGE;
   const menuButton = document.querySelector('.menu-toggle');
   const navigation = document.getElementById('site-nav');
   const tabs = Array.from(document.querySelectorAll('[data-experience]'));
@@ -37,17 +37,6 @@ const backwardKey = () => document.documentElement.dir === 'rtl' ? 'ArrowRight' 
 
   function translate(key) {
     return dictionaries[language]?.[key] || dictionaries.en?.[key] || key;
-  }
-
-  /* Right-to-left languages use the mirrored stylesheet. The normal one stays on until it has loaded. */
-  function setDirection(direction) {
-    const normal = document.getElementById('styles');
-    const mirrored = document.getElementById('styles-rtl');
-    const rtl = direction === 'rtl';
-    document.documentElement.dir = direction;
-    mirrored.onload = () => { normal.disabled = document.documentElement.dir === 'rtl'; };
-    normal.disabled = rtl && Boolean(mirrored.sheet);
-    mirrored.disabled = !rtl;
   }
 
   /* Keeps the brand name as it is: never translated, never reordered in Arabic. */
@@ -159,10 +148,9 @@ const backwardKey = () => document.documentElement.dir === 'rtl' ? 'ArrowRight' 
     if (!scrollFrame) scrollFrame = requestAnimationFrame(updateScrollState);
   }
 
-  function setLanguage(next, persist = true) {
+  function setLanguage(next) {
     language = Object.hasOwn(dictionaries, next) ? next : 'en';
-    document.documentElement.lang = language;
-    setDirection(language === 'ar' ? 'rtl' : 'ltr');
+    languageMenu.show(language);
     document.title = translate('pageTitle');
     document.querySelector('meta[name="description"]').content = translate('metaDescription');
     document.querySelector('meta[property="og:title"]').content = translate('pageTitle');
@@ -171,14 +159,9 @@ const backwardKey = () => document.documentElement.dir === 'rtl' ? 'ArrowRight' 
     document.querySelectorAll('[data-i18n-aria]').forEach(element => { element.setAttribute('aria-label', translate(element.dataset.i18nAria)); });
     document.querySelectorAll('[data-i18n-alt]').forEach(element => { element.setAttribute('alt', translate(element.dataset.i18nAlt)); });
     navigation.setAttribute('aria-label', translate('navLabel'));
-    languageSelect.value = language;
-    document.querySelector('.language-code').textContent = language.toUpperCase();
     setMenu(false);
     updateExperience();
     updateFlip();
-    if (persist) {
-      try { localStorage.setItem('hocusLanguage', language); } catch (_) { /* Storage is optional. */ }
-    }
   }
 
   tabs.forEach((tab, index) => {
@@ -212,7 +195,10 @@ const backwardKey = () => document.documentElement.dir === 'rtl' ? 'ArrowRight' 
     flipped = !flipped;
     updateFlip();
   }));
-  languageSelect.addEventListener('change', () => setLanguage(languageSelect.value));
+  document.addEventListener('hocus:language', event => setLanguage(event.detail));
+  document.querySelector('.language-button').addEventListener('click', () => {
+    if (menuButton.getAttribute('aria-expanded') === 'true') setMenu(false);
+  });
   menuButton.addEventListener('click', () => setMenu(menuButton.getAttribute('aria-expanded') !== 'true'));
   navLinks.forEach(link => link.addEventListener('click', event => {
     event.preventDefault();
@@ -282,12 +268,9 @@ const backwardKey = () => document.documentElement.dir === 'rtl' ? 'ArrowRight' 
     }
   });
 
-  let savedLanguage;
-  try { savedLanguage = localStorage.getItem('hocusLanguage'); } catch (_) { /* Storage is optional. */ }
-  const queryLanguage = new URLSearchParams(window.location.search).get('lang');
-  const browserLanguage = navigator.language.split('-')[0];
-  const chosenLanguage = [queryLanguage, savedLanguage, browserLanguage, 'en'].find(value => value && Object.hasOwn(dictionaries, value));
-  setLanguage(chosenLanguage, Boolean(queryLanguage));
+  const start = languageMenu.preferred();
+  setLanguage(start.language);
+  if (start.fromAddress) languageMenu.save(start.language);
   scheduleScrollUpdate();
 })();
 
