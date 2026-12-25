@@ -1,0 +1,16 @@
+/* Arabic fonts and details. The mirrored layout is in styles-rtl.css. */
+@font-face{font-family:'Noto Naskh Arabic';font-style:normal;font-weight:400 700;font-display:swap;src:url("assets/fonts/noto-naskh-arabic.woff2") format('woff2');unicode-range:U+0600-06FF,U+0750-077F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFC}
+@font-face{font-family:'Noto Sans Arabic';font-style:normal;font-weight:100 900;font-display:swap;src:url("assets/fonts/noto-sans-arabic.woff2") format('woff2');unicode-range:U+0600-06FF,U+0750-077F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFC}
+html[lang="ar"]{--serif:'Noto Naskh Arabic','Cormorant Garamond',Georgia,serif;--sans:'Noto Sans Arabic','Manrope',system-ui,sans-serif}
+html[lang="ar"] body *:not(.brand-wordmark,.brand-wordmark *){letter-spacing:0!important}
+html[lang="ar"] :is(h1,h2,h3){line-height:1.45!important}
+html[lang="ar"] :is(.astral-benefits strong,.web-daily-card strong,.manifesto>div,.menu-footer>p){line-height:1.5!important}
+html[lang="ar"] em{font-style:normal}
+html[lang="ar"] .hero-world h1{font-size:clamp(2.7rem,5vw,4.8rem)}
+/* The mirrored pictures keep their original crop. */
+html[lang="ar"] :is(.hero-backdrop,.download-art) img,html[lang="ar"] .web-daily-card > img{transform:scaleX(-1)}
+html[lang="ar"] .hero-backdrop img{object-position:right center}
+html[lang="ar"] .web-daily-card > img{object-position:61% center}
+html[lang="ar"] .direction-arrow{transform:scaleX(-1)}
+@media(min-width:761px) and (max-width:1190px){html[lang="ar"] .hero-world h1{font-size:clamp(2.4rem,4.4vw,3.4rem)}}
+@media(max-width:760px){html[lang="ar"] .hero-backdrop img{object-position:90% center}}

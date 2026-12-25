@@ -6,7 +6,13 @@
   const names = {
     en: { dark: "Switch to dark mode", light: "Switch to light mode" },
     tr: { dark: "Karanlık moda geç", light: "Aydınlık moda geç" },
-    hi: { dark: "डार्क मोड चालू करें", light: "लाइट मोड चालू करें" }
+    hi: { dark: "डार्क मोड चालू करें", light: "लाइट मोड चालू करें" },
+    es: { dark: "Activar el modo oscuro", light: "Activar el modo claro" },
+    pt: { dark: "Ativar o modo escuro", light: "Ativar o modo claro" },
+    de: { dark: "Dunkelmodus einschalten", light: "Hellmodus einschalten" },
+    fr: { dark: "Passer en mode sombre", light: "Passer en mode clair" },
+    ar: { dark: "التبديل إلى الوضع الداكن", light: "التبديل إلى الوضع الفاتح" },
+    id: { dark: "Beralih ke mode gelap", light: "Beralih ke mode terang" }
   };
 
   function read() {

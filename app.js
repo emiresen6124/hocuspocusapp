@@ -1,5 +1,9 @@
 const artwork = {"coffee": {"large": "assets/coffee-1000.webp", "small": "assets/coffee-600.webp"}, "tarot": {"large": "assets/tarot-1000.webp", "small": "assets/tarot-600.webp"}, "katina": {"large": "assets/katina-1000.webp", "small": "assets/katina-600.webp"}, "dream": {"large": "assets/dream-1000.webp", "small": "assets/dream-600.webp"}};
 
+/* In a right-to-left language the next tab is on the left. */
+const forwardKey = () => document.documentElement.dir === 'rtl' ? 'ArrowLeft' : 'ArrowRight';
+const backwardKey = () => document.documentElement.dir === 'rtl' ? 'ArrowRight' : 'ArrowLeft';
+
 (() => {
   'use strict';
   const dictionaries = window.HOCUS_I18N;
@@ -33,6 +37,32 @@ const artwork = {"coffee": {"large": "assets/coffee-1000.webp", "small": "assets
 
   function translate(key) {
     return dictionaries[language]?.[key] || dictionaries.en?.[key] || key;
+  }
+
+  /* Right-to-left languages use the mirrored stylesheet. The normal one stays on until it has loaded. */
+  function setDirection(direction) {
+    const normal = document.getElementById('styles');
+    const mirrored = document.getElementById('styles-rtl');
+    const rtl = direction === 'rtl';
+    document.documentElement.dir = direction;
+    mirrored.onload = () => { normal.disabled = document.documentElement.dir === 'rtl'; };
+    normal.disabled = rtl && Boolean(mirrored.sheet);
+    mirrored.disabled = !rtl;
+  }
+
+  /* Keeps the brand name as it is: never translated, never reordered in Arabic. */
+  function setText(element, text) {
+    if (!/Hocus Pocus/i.test(text)) { element.textContent = text; return; }
+    const line = document.createElement('span');
+    line.append(...text.split(/(Hocus Pocus)/i).filter(Boolean).map(part => {
+      if (!/^Hocus Pocus$/i.test(part)) return part;
+      const brand = document.createElement('bdi');
+      brand.translate = false;
+      brand.dir = 'ltr';
+      brand.textContent = part;
+      return brand;
+    }));
+    element.replaceChildren(line);
   }
 
   function updateExperience(animate = false) {
@@ -132,15 +162,17 @@ const artwork = {"coffee": {"large": "assets/coffee-1000.webp", "small": "assets
   function setLanguage(next, persist = true) {
     language = Object.hasOwn(dictionaries, next) ? next : 'en';
     document.documentElement.lang = language;
+    setDirection(language === 'ar' ? 'rtl' : 'ltr');
     document.title = translate('pageTitle');
     document.querySelector('meta[name="description"]').content = translate('metaDescription');
     document.querySelector('meta[property="og:title"]').content = translate('pageTitle');
     document.querySelector('meta[property="og:description"]').content = translate('metaDescription');
-    document.querySelectorAll('[data-i18n]').forEach(element => { element.textContent = translate(element.dataset.i18n); });
+    document.querySelectorAll('[data-i18n]').forEach(element => { setText(element, translate(element.dataset.i18n)); });
     document.querySelectorAll('[data-i18n-aria]').forEach(element => { element.setAttribute('aria-label', translate(element.dataset.i18nAria)); });
     document.querySelectorAll('[data-i18n-alt]').forEach(element => { element.setAttribute('alt', translate(element.dataset.i18nAlt)); });
-    navigation.setAttribute('aria-label', {tr: 'Ana menü', en: 'Main navigation', hi: 'मुख्य नेविगेशन'}[language]);
+    navigation.setAttribute('aria-label', translate('navLabel'));
     languageSelect.value = language;
+    document.querySelector('.language-code').textContent = language.toUpperCase();
     setMenu(false);
     updateExperience();
     updateFlip();
@@ -156,8 +188,8 @@ const artwork = {"coffee": {"large": "assets/coffee-1000.webp", "small": "assets
     });
     tab.addEventListener('keydown', event => {
       let next;
-      if (event.key === 'ArrowRight') next = (index + 1) % tabs.length;
-      else if (event.key === 'ArrowLeft') next = (index - 1 + tabs.length) % tabs.length;
+      if (event.key === forwardKey()) next = (index + 1) % tabs.length;
+      else if (event.key === backwardKey()) next = (index - 1 + tabs.length) % tabs.length;
       else if (event.key === 'Home') next = 0;
       else if (event.key === 'End') next = tabs.length - 1;
       else return;
@@ -287,8 +319,8 @@ const artwork = {"coffee": {"large": "assets/coffee-1000.webp", "small": "assets
     tab.addEventListener('click', () => selectFeature(tab));
     tab.addEventListener('keydown', event => {
       let next;
-      if (event.key === 'ArrowDown' || event.key === 'ArrowRight') next = (index + 1) % tabs.length;
-      else if (event.key === 'ArrowUp' || event.key === 'ArrowLeft') next = (index - 1 + tabs.length) % tabs.length;
+      if (event.key === 'ArrowDown' || event.key === forwardKey()) next = (index + 1) % tabs.length;
+      else if (event.key === 'ArrowUp' || event.key === backwardKey()) next = (index - 1 + tabs.length) % tabs.length;
       else if (event.key === 'Home') next = 0;
       else if (event.key === 'End') next = tabs.length - 1;
       else return;

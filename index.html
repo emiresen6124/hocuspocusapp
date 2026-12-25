@@ -12,8 +12,10 @@
   <link rel="canonical" href="https://hocuspocusapp.com/">
   <title>Hocus Pocus | Kendine açılan yeni bir dünya</title>
   <link rel="icon" href="assets/favicon.png" type="image/png">
-  <script src="theme.js"></script>
-  <link rel="stylesheet" href="styles.css?v=6">
+  <script src="theme.js?v=7"></script>
+  <link rel="stylesheet" href="styles.css?v=7" id="styles">
+  <link rel="stylesheet" href="styles-rtl.css?v=7" id="styles-rtl" disabled>
+  <link rel="stylesheet" href="arabic.css?v=7">
 </head>
 <body id="top">
   <a class="skip-link" href="#main" data-i18n="skipLink">İçeriğe geç</a>
@@ -43,7 +45,7 @@
     <div class="header-inner container">
       <a class="brand" href="#top" aria-label="Hocus Pocus">
         <img src="assets/hp-logo.webp" width="62" height="62" alt="" class="brand-icon">
-        <span class="brand-wordmark">Hocus Pocus<span class="brand-dot">.</span></span>
+        <span class="brand-wordmark" translate="no" dir="ltr">Hocus Pocus<span class="brand-dot">.</span></span>
       </a>
       <nav id="site-nav" class="site-nav" aria-label="Main navigation">
         <p class="menu-eyebrow" data-i18n="menuEyebrow">KENDİ DÜNYANA AÇIL</p>
@@ -56,10 +58,17 @@
       <div class="header-actions">
         <div class="language-wrap">
           <svg class="language-icon line-icon" aria-hidden="true"><use href="#icon-globe"/></svg>
+          <span class="language-code" aria-hidden="true">TR</span>
           <select id="language" aria-label="Dil seçimi" data-i18n-aria="languageLabel">
-            <option value="tr" lang="tr">TR</option>
-            <option value="en" lang="en">EN</option>
-            <option value="hi" lang="hi">हिं</option>
+            <option value="tr" lang="tr">Türkçe</option>
+            <option value="en" lang="en">English</option>
+            <option value="ar" lang="ar">العربية</option>
+            <option value="hi" lang="hi">हिन्दी</option>
+            <option value="es" lang="es">Español</option>
+            <option value="pt" lang="pt">Português</option>
+            <option value="de" lang="de">Deutsch</option>
+            <option value="fr" lang="fr">Français</option>
+            <option value="id" lang="id">Bahasa Indonesia</option>
           </select>
           <svg class="select-chevron" viewBox="0 0 12 8" aria-hidden="true"><path d="m1 1 5 5 5-5"/></svg>
         </div>
@@ -157,15 +166,15 @@
  <details open><summary><span data-i18n="faqOneQ">Hocus Pocus’ta neler keşfedebilirim?</span><svg class="line-icon" aria-hidden="true"><use href="#icon-plus"/></svg></summary><p data-i18n="faqOneA">Kahve, Tarot, Katina ve rüya yorumlarını tek bir mobil deneyimde keşfedebilirsin.</p></details>
  <details><summary><span data-i18n="faqTwoQ">Günlük erişim ve krediler nasıl çalışır?</span><svg class="line-icon" aria-hidden="true"><use href="#icon-plus"/></svg></summary><p data-i18n="faqTwoA">Uygulamada günlük erişim sunulur. Uygun reklamları izleyerek ek kredi kazanabilirsin.</p></details>
  <details><summary><span data-i18n="faqPremiumQ">Astral Premium neler sunar?</span><svg class="line-icon" aria-hidden="true"><use href="#icon-plus"/></svg></summary><p data-i18n="faqPremiumA">Astral Premium; sesli dinleme, derin yorumlar, reklamsız deneyim ve aylık 5.000 kredi ayrıcalıklarını bir araya getirir. Güncel plan ve koşulları uygulamada inceleyebilirsin.</p></details>
- <details><summary><span data-i18n="faqThreeQ">Hangi dillerde kullanabilirim?</span><svg class="line-icon" aria-hidden="true"><use href="#icon-plus"/></svg></summary><p data-i18n="faqThreeA">Türkçe, İngilizce ve Hintçe görüntüleyebilirsin.</p></details>
+ <details><summary><span data-i18n="faqThreeQ">Hangi dillerde kullanabilirim?</span><svg class="line-icon" aria-hidden="true"><use href="#icon-plus"/></svg></summary><p data-i18n="faqThreeA">Uygulamayı ve bu siteyi dokuz dilde kullanabilirsin: İngilizce, Arapça, Türkçe, Hintçe, İspanyolca, Portekizce, Almanca, Fransızca ve Endonezce. Sitenin dilini sayfanın üst kısmından değiştirebilirsin.</p></details>
  <details><summary><span data-i18n="faqFourQ">Nasıl destek alabilirim?</span><svg class="line-icon" aria-hidden="true"><use href="#icon-plus"/></svg></summary><p data-i18n="faqFourA">Soruların için business@experlize.net adresine yazabilirsin.</p></details>
 </div></section>
-<section class="download-section" id="download" aria-labelledby="download-title"><div class="download-art" aria-hidden="true"><img src="assets/dream-1000.webp" width="1000" height="667" alt="" loading="lazy"></div><div class="container download-inner"><div class="download-copy"><div class="download-brand"><img src="assets/hp-logo.webp" alt="Hocus Pocus" width="62" height="62" loading="lazy"><span>Hocus Pocus</span></div><p class="eyebrow" data-i18n="downloadEyebrow">KÜÇÜK BİR AN, YENİ BİR BAKIŞ</p><h2 id="download-title"><span data-i18n="downloadTitle">Günün en güzel ritüeli:</span><em data-i18n="downloadTitleEnd">kendin.</em></h2><p class="body-copy" data-i18n="downloadDescription">Biraz merak, biraz sezgi. Hocus Pocus ile kendi dünyana açılan kapıyı arala.</p><a class="button" href="https://play.google.com/store/apps/details?id=com.hocus_pocus.app" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#icon-play"/></svg><span data-i18n="googlePlay">Google Play’de keşfet</span></a></div></div></section>
+<section class="download-section" id="download" aria-labelledby="download-title"><div class="download-art" aria-hidden="true"><img src="assets/dream-1000.webp" width="1000" height="667" alt="" loading="lazy"></div><div class="container download-inner"><div class="download-copy"><div class="download-brand"><img src="assets/hp-logo.webp" alt="Hocus Pocus" width="62" height="62" loading="lazy"><span translate="no" dir="ltr">Hocus Pocus</span></div><p class="eyebrow" data-i18n="downloadEyebrow">KÜÇÜK BİR AN, YENİ BİR BAKIŞ</p><h2 id="download-title"><span data-i18n="downloadTitle">Günün en güzel ritüeli:</span><em data-i18n="downloadTitleEnd">kendin.</em></h2><p class="body-copy" data-i18n="downloadDescription">Biraz merak, biraz sezgi. Hocus Pocus ile kendi dünyana açılan kapıyı arala.</p><a class="button" href="https://play.google.com/store/apps/details?id=com.hocus_pocus.app" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#icon-play"/></svg><span data-i18n="googlePlay">Google Play’de keşfet</span></a></div></div></section>
 </main>
   <footer class="site-footer container">
-    <div class="footer-top"><div><a class="brand footer-brand" href="#top"><img src="assets/hp-logo.webp" width="62" height="62" alt="" class="brand-icon" loading="lazy"><span class="brand-wordmark">Hocus Pocus<span class="brand-dot">.</span></span></a><p data-i18n="footerTagline">Günün içinde, kendine küçük bir alan.</p></div><a class="contact-link" href="mailto:business@experlize.net"><span data-i18n="footerContact">Bize ulaş</span><strong>business@experlize.net</strong></a></div>
-    <div class="footer-wordmark" aria-hidden="true">Hocus Pocus<span>.</span></div>
-    <div class="footer-bottom"><p data-i18n="copyright">© 2026 Experlize LTD. Tüm hakları saklıdır.</p><div class="footer-links"><a href="privacy.html" target="_blank" rel="noopener noreferrer" data-i18n="privacy">Gizlilik politikası</a><a href="delete-account.html" target="_blank" rel="noopener noreferrer" data-i18n="deleteAccount">Hesap silme</a></div><span class="footer-languages" data-i18n="footerLanguages">Türkçe · English · हिन्दी</span></div>
+    <div class="footer-top"><div><a class="brand footer-brand" href="#top"><img src="assets/hp-logo.webp" width="62" height="62" alt="" class="brand-icon" loading="lazy"><span class="brand-wordmark" translate="no" dir="ltr">Hocus Pocus<span class="brand-dot">.</span></span></a><p data-i18n="footerTagline">Günün içinde, kendine küçük bir alan.</p></div><a class="contact-link" href="mailto:business@experlize.net"><span data-i18n="footerContact">Bize ulaş</span><strong>business@experlize.net</strong></a></div>
+    <div class="footer-wordmark" dir="ltr" translate="no" aria-hidden="true">Hocus Pocus<span>.</span></div>
+    <div class="footer-bottom"><p data-i18n="copyright">© 2026 Experlize LTD. Tüm hakları saklıdır.</p><div class="footer-links"><a href="privacy.html" target="_blank" rel="noopener noreferrer" data-i18n="privacy">Gizlilik politikası</a><a href="delete-account.html" target="_blank" rel="noopener noreferrer" data-i18n="deleteAccount">Hesap silme</a></div><span class="footer-languages" dir="ltr" translate="no" data-i18n="footerLanguages">English · العربية · Türkçe · हिन्दी · Español · Português · Deutsch · Français · Bahasa Indonesia</span></div>
   </footer>
   <dialog id="experience-chooser" class="experience-chooser" aria-labelledby="chooser-title" aria-describedby="chooser-description">
     <div class="chooser-inner">
@@ -188,7 +197,8 @@
     <a class="button dock-cta" href="https://play.google.com/store/apps/details?id=com.hocus_pocus.app" target="_blank" rel="noopener noreferrer"><span data-i18n="dockCta">Keşfet</span></a>
     <button type="button" class="dock-close icon-button" aria-label="İndirme çubuğunu kapat" data-i18n-aria="dockClose"><svg class="line-icon" aria-hidden="true"><use href="#icon-plus"/></svg></button>
   </aside>
-  <script src="i18n.js"></script>
-  <script src="app.js"></script>
+  <script src="i18n.js?v=7"></script>
+  <script src="i18n-more.js?v=7"></script>
+  <script src="app.js?v=7"></script>
 </body>
 </html>
