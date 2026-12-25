@@ -1053,7 +1053,6 @@ img::selection{background:transparent!important}
 .language-code{font-size:.875rem;font-weight:600;line-height:1;min-width:20px;text-align:center}
 #language{position:absolute;inset:0;width:100%;height:100%;min-width:0;opacity:0;cursor:pointer}
 .language-wrap:focus-within:has(:focus-visible){outline:2px solid var(--deep);outline-offset:2px}
-.footer-languages{line-height:1.8}
 
 /* Languages with longer words than Turkish and English. */
 :is(html:lang(es),html:lang(pt),html:lang(de),html:lang(fr),html:lang(id)) .hero-world h1{font-size:clamp(3.1rem,5.1vw,5.2rem)}
@@ -1063,3 +1062,39 @@ img::selection{background:transparent!important}
  :is(html:lang(es),html:lang(pt),html:lang(de),html:lang(fr),html:lang(id)) .astral-benefits strong{font-size:1.4rem}
 }
 @media(max-width:760px){.language-wrap{margin-inline-end:7px}}
+
+/* Footer columns. */
+.footer-main{display:grid;grid-template-columns:1.5fr 1fr 1.1fr 1.2fr;gap:40px;padding-bottom:34px}
+.footer-intro>p{font-size:.875rem;color:var(--muted);margin-top:13px;max-width:260px}
+.footer-column{display:flex;flex-direction:column;align-items:flex-start;font-size:.875rem}
+.site-footer .footer-column h2,html[lang="hi"] .site-footer .footer-column h2{font:600 .875rem/1.6 var(--sans);letter-spacing:0;color:var(--ink);margin:0 0 8px}
+.footer-column a{display:inline-flex;align-items:center;min-height:34px;color:var(--muted)}
+.footer-column a:hover{color:var(--purple);text-decoration:underline;text-underline-offset:4px}
+.footer-column address{font-style:normal;font-size:.8125rem;line-height:1.75;color:var(--muted);margin-top:6px}
+.footer-bottom{justify-content:center;text-align:center}
+@media(max-width:980px){.footer-main{grid-template-columns:repeat(3,1fr);gap:32px 24px}.footer-intro{grid-column:1/-1}}
+@media(max-width:760px){.footer-main{grid-template-columns:1fr 1fr}.footer-column a{min-height:44px}.footer-column:last-child{grid-column:1/-1}}
+
+/* Legal pages: side menu, and one language at a time. */
+.legal-page{width:min(1180px,calc(100% - 40px))}
+.legal-tools{display:flex;align-items:center;gap:12px}
+.legal-language{display:flex;padding:3px;border:1px solid var(--line);border-radius:11px}
+.legal-language button{min-height:36px;padding:0 13px;border:0;border-radius:8px;background:none;color:var(--muted);font-size:.8125rem;font-weight:600;cursor:pointer}
+.legal-language button[aria-pressed="true"]{background:#714294;color:#fff}
+.legal-layout{display:grid;grid-template-columns:230px minmax(0,1fr);gap:34px;align-items:start}
+.legal-nav{position:sticky;top:24px;display:flex;flex-direction:column;gap:3px}
+.legal-nav a{padding:10px 14px;border-radius:10px;color:var(--muted);font-size:.875rem;line-height:1.5}
+.legal-nav a:hover{color:var(--purple)}
+.legal-nav a[aria-current]{background:#eee4f3;color:#5f3480;font-weight:600}
+html[data-theme="dark"] .legal-nav a[aria-current]{background:#2c203c;color:#f3ecf8}
+html[lang="en"] .legal-page :is(.legal-card,.legal-nav span)[lang="tr"],html[lang="tr"] .legal-page :is(.legal-card,.legal-nav span)[lang="en"]{display:none}
+.legal-card h2{font-size:1.65rem}
+.legal-card h2+:is(ul,ol),.legal-card p+:is(ul,ol),.legal-card :is(ul,ol)+p{margin-top:10px}
+.legal-card p+p{margin-top:12px}
+.legal-foot{margin-top:28px;text-align:center;font-size:.8125rem;color:var(--muted)}
+@media(max-width:900px){
+ .legal-layout{grid-template-columns:minmax(0,1fr);gap:18px}
+ .legal-nav{position:static;display:grid;grid-template-columns:1fr 1fr;gap:6px}
+ .legal-nav a{display:flex;align-items:center;min-height:44px;border:1px solid var(--line)}
+}
+@media(max-width:480px){.legal-tools{gap:8px}.legal-page .back-link>span{display:none}.legal-language button{padding:0 10px;min-height:40px}}

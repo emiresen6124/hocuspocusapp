@@ -6,18 +6,30 @@
   const copy = {
     "tr": {
       "navLabel": "Ana menü",
-      "footerLanguages": "English · العربية · Türkçe · हिन्दी · Español · Português · Deutsch · Français · Bahasa Indonesia",
-      "faqThreeA": "Uygulamayı ve bu siteyi dokuz dilde kullanabilirsin: İngilizce, Arapça, Türkçe, Hintçe, İspanyolca, Portekizce, Almanca, Fransızca ve Endonezce. Sitenin dilini sayfanın üst kısmından değiştirebilirsin."
+      "faqThreeA": "Uygulamayı ve bu siteyi dokuz dilde kullanabilirsin: İngilizce, Arapça, Türkçe, Hintçe, İspanyolca, Portekizce, Almanca, Fransızca ve Endonezce. Sitenin dilini sayfanın üst kısmından değiştirebilirsin.",
+      "footerLegal": "Yasal",
+      "terms": "Hizmet şartları",
+      "cookies": "Çerezler",
+      "purchases": "Satın alma ve iade",
+      "community": "Topluluk kuralları"
     },
     "en": {
       "navLabel": "Main navigation",
-      "footerLanguages": "English · العربية · Türkçe · हिन्दी · Español · Português · Deutsch · Français · Bahasa Indonesia",
-      "faqThreeA": "The app and this website are available in nine languages: English, Arabic, Turkish, Hindi, Spanish, Portuguese, German, French and Indonesian. You can change the website language at the top of the page."
+      "faqThreeA": "The app and this website are available in nine languages: English, Arabic, Turkish, Hindi, Spanish, Portuguese, German, French and Indonesian. You can change the website language at the top of the page.",
+      "footerLegal": "Legal",
+      "terms": "Terms of service",
+      "cookies": "Cookies",
+      "purchases": "Purchases and refunds",
+      "community": "Community rules"
     },
     "hi": {
       "navLabel": "मुख्य नेविगेशन",
-      "footerLanguages": "English · العربية · Türkçe · हिन्दी · Español · Português · Deutsch · Français · Bahasa Indonesia",
-      "faqThreeA": "ऐप और यह वेबसाइट नौ भाषाओं में उपलब्ध हैं: अंग्रेज़ी, अरबी, तुर्की, हिंदी, स्पैनिश, पुर्तगाली, जर्मन, फ़्रेंच और इंडोनेशियाई। वेबसाइट की भाषा आप पेज के ऊपर से बदल सकते हैं।"
+      "faqThreeA": "ऐप और यह वेबसाइट नौ भाषाओं में उपलब्ध हैं: अंग्रेज़ी, अरबी, तुर्की, हिंदी, स्पैनिश, पुर्तगाली, जर्मन, फ़्रेंच और इंडोनेशियाई। वेबसाइट की भाषा आप पेज के ऊपर से बदल सकते हैं।",
+      "footerLegal": "कानूनी",
+      "terms": "सेवा की शर्तें",
+      "cookies": "कुकीज़",
+      "purchases": "खरीदारी और रिफ़ंड",
+      "community": "समुदाय के नियम"
     },
     "es": {
       "pageTitle": "Hocus Pocus | un mundo nuevo se abre para ti",
@@ -196,7 +208,11 @@
       "premiumNote": "El plan, el precio y las condiciones actuales se muestran en la app.",
       "faqPremiumQ": "¿Qué incluye Astral Premium?",
       "faqPremiumA": "Astral Premium reúne escucha en audio, lecturas profundas, una experiencia sin anuncios y 5.000 créditos al mes. Puedes consultar el plan y las condiciones actuales en la app.",
-      "footerLanguages": "English · العربية · Türkçe · हिन्दी · Español · Português · Deutsch · Français · Bahasa Indonesia"
+      "footerLegal": "Legal",
+      "terms": "Términos del servicio",
+      "cookies": "Cookies",
+      "purchases": "Compras y reembolsos",
+      "community": "Normas de la comunidad"
     },
     "pt": {
       "pageTitle": "Hocus Pocus | um novo mundo se abre para você",
@@ -375,7 +391,11 @@
       "premiumNote": "O plano, o preço e as condições atuais aparecem no app.",
       "faqPremiumQ": "O que o Astral Premium inclui?",
       "faqPremiumA": "O Astral Premium reúne audição em áudio, leituras profundas, uma experiência sem anúncios e 5.000 créditos por mês. Você pode ver o plano e as condições atuais no app.",
-      "footerLanguages": "English · العربية · Türkçe · हिन्दी · Español · Português · Deutsch · Français · Bahasa Indonesia"
+      "footerLegal": "Legal",
+      "terms": "Termos de serviço",
+      "cookies": "Cookies",
+      "purchases": "Compras e reembolsos",
+      "community": "Regras da comunidade"
     },
     "de": {
       "pageTitle": "Hocus Pocus | eine neue Welt öffnet sich dir",
@@ -554,7 +574,11 @@
       "premiumNote": "Aktuelle Pläne, Preise und Bedingungen findest du in der App.",
       "faqPremiumQ": "Was bietet Astral Premium?",
       "faqPremiumA": "Astral Premium vereint Audio, ausführliche Deutungen, ein werbefreies Erlebnis und 5.000 Credits im Monat. Den aktuellen Plan und die Bedingungen findest du in der App.",
-      "footerLanguages": "English · العربية · Türkçe · हिन्दी · Español · Português · Deutsch · Français · Bahasa Indonesia"
+      "footerLegal": "Rechtliches",
+      "terms": "Nutzungsbedingungen",
+      "cookies": "Cookies",
+      "purchases": "Käufe und Erstattungen",
+      "community": "Community-Regeln"
     },
     "fr": {
       "pageTitle": "Hocus Pocus | un nouveau monde s’ouvre à toi",
@@ -733,7 +757,11 @@
       "premiumNote": "Les offres, prix et conditions actuels sont indiqués dans l’app.",
       "faqPremiumQ": "Que comprend Astral Premium ?",
       "faqPremiumA": "Astral Premium réunit l’écoute audio, les lectures approfondies, une expérience sans publicité et 5 000 crédits par mois. Tu peux consulter l’offre et les conditions actuelles dans l’app.",
-      "footerLanguages": "English · العربية · Türkçe · हिन्दी · Español · Português · Deutsch · Français · Bahasa Indonesia"
+      "footerLegal": "Mentions légales",
+      "terms": "Conditions d’utilisation",
+      "cookies": "Cookies",
+      "purchases": "Achats et remboursements",
+      "community": "Règles de la communauté"
     },
     "ar": {
       "pageTitle": "Hocus Pocus | عالم جديد ينفتح لك",
@@ -912,7 +940,11 @@
       "premiumNote": "تظهر الخطط والأسعار والشروط الحالية في التطبيق.",
       "faqPremiumQ": "ماذا يتضمن Astral Premium؟",
       "faqPremiumA": "يجمع Astral Premium بين الاستماع الصوتي والقراءات المتعمقة وتجربة بلا إعلانات ورصيد 5,000 كل شهر. يمكنك الاطلاع على الخطة والشروط الحالية في التطبيق.",
-      "footerLanguages": "English · العربية · Türkçe · हिन्दी · Español · Português · Deutsch · Français · Bahasa Indonesia"
+      "footerLegal": "قانوني",
+      "terms": "شروط الخدمة",
+      "cookies": "ملفات تعريف الارتباط",
+      "purchases": "المشتريات والاسترداد",
+      "community": "قواعد المجتمع"
     },
     "id": {
       "pageTitle": "Hocus Pocus | dunia baru terbuka untukmu",
@@ -1091,7 +1123,11 @@
       "premiumNote": "Paket, harga, dan ketentuan terbaru ditampilkan di aplikasi.",
       "faqPremiumQ": "Apa saja isi Astral Premium?",
       "faqPremiumA": "Astral Premium menggabungkan audio, bacaan mendalam, pengalaman tanpa iklan, dan 5.000 kredit setiap bulan. Kamu bisa melihat paket dan ketentuan terbaru di aplikasi.",
-      "footerLanguages": "English · العربية · Türkçe · हिन्दी · Español · Português · Deutsch · Français · Bahasa Indonesia"
+      "footerLegal": "Legal",
+      "terms": "Ketentuan layanan",
+      "cookies": "Cookie",
+      "purchases": "Pembelian dan pengembalian dana",
+      "community": "Aturan komunitas"
     }
   };
   const dictionaries = window.HOCUS_I18N || (window.HOCUS_I18N = {});
