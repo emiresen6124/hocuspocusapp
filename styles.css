@@ -1167,8 +1167,6 @@ html[lang="hi"] .legal-card h2{font-size:1.35rem;line-height:1.5}
 .streak-days small{display:block;color:var(--muted);font-size:.8125rem;line-height:1.4}
 .daily-card{display:grid;grid-template-columns:150px minmax(0,1fr);align-items:center;gap:32px}
 .daily-card-art{position:relative;height:216px}
-.daily-card-art img{position:absolute;top:18px;left:8px;width:118px;height:178px;object-fit:cover;border:3px solid #f3e2b8;border-radius:13px;box-shadow:0 9px 20px #3a1d5038;transform:rotate(-9deg)}
-.daily-card-art img+img{left:28px;transform:rotate(7deg)}
 .room-list{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 0;padding:0;list-style:none}
 .room-list li{padding:7px 13px;border-radius:11px;background:#eee4f3;color:#5f3480;font-size:.875rem;font-weight:600;line-height:1.5}
 html[lang="hi"] .daily-panel h3{font:500 1.8rem/1.45 'Noto Sans Devanagari',var(--sans);letter-spacing:0}
@@ -1201,16 +1199,12 @@ html[data-theme="dark"] .room-list li{background:#3a2a4e;color:#e7d6f3}
  .streak-days i{font-size:.625rem}
  .daily-card{grid-template-columns:104px minmax(0,1fr);gap:20px}
  .daily-card-art{width:104px;height:150px}
- .daily-card-art img{top:12px;left:2px;width:82px;height:124px}
- .daily-card-art img+img{left:18px}
  html[lang="hi"] .daily-panel h3{font-size:1.5rem}
  html[lang="hi"] .daily-wheel h3{font-size:1.75rem}
 }
 @media(max-width:380px){
  .daily-card{grid-template-columns:82px minmax(0,1fr);gap:18px}
  .daily-card-art{width:82px;height:126px}
- .daily-card-art img{width:64px;height:100px}
- .daily-card-art img+img{left:14px}
  .daily-panel h3{font-size:1.85rem}
  .streak-days b{width:54px;height:54px;font-size:.9375rem}
 }
@@ -1222,3 +1216,58 @@ html[data-theme="dark"] .room-list li{background:#3a2a4e;color:#e7d6f3}
 .language-offer button{width:44px;height:44px;border:0;border-radius:12px;background:#ffffff1f;color:#fff;font-size:1.35rem;line-height:1}
 .language-offer button:hover{background:#ffffff38}
 .dock-visible .language-offer{display:none}
+
+/* The app's own cards */
+.deck{padding-top:0;padding-bottom:85px}
+.deck-row{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:20px;margin:0;padding:14px 0 26px;list-style:none}
+.deck-row li{min-width:0;transition:transform .35s}
+.deck-row li:nth-child(even){transform:translateY(24px)}
+.deck-row li:hover{transform:translateY(-8px)}
+.deck-row li:nth-child(even):hover{transform:translateY(14px)}
+.deck-card{position:relative;display:block;aspect-ratio:2/3;border-radius:7%/4.7%;overflow:hidden;box-shadow:0 14px 28px #3a1d5033;container-type:inline-size}
+.deck-card img{display:block;width:100%;height:100%;object-fit:cover}
+.deck-name{position:absolute;inset:89.6% 14% 3.4%;display:grid;place-items:center;color:#4b1f52;font:700 8.8cqw/1 var(--serif);white-space:nowrap}
+html[lang="hi"] .deck-name{font:600 7.6cqw/1 'Noto Sans Devanagari',var(--sans)}
+.daily-card-art .deck-card{position:absolute;top:18px;left:6px;width:120px;transform:rotate(-9deg)}
+.daily-card-art .deck-card+.deck-card{left:30px;transform:rotate(7deg)}
+.luna{margin-top:22px;padding:16px 18px;border:1px solid #e5d8eb;border-radius:18px 18px 18px 4px;background:#fffefd}
+.luna p{margin:0;color:var(--muted);font-size:.9375rem;line-height:1.65}
+.luna .luna-name{display:flex;flex-wrap:wrap;align-items:center;gap:6px 9px;margin-bottom:9px;color:var(--ink)}
+.luna-name svg{width:34px;height:34px;padding:8px;border:1.5px solid #d9bc87;border-radius:50%;background:#54306a;color:#f6e2b1}
+.luna-name>span{padding:3px 10px;border:1px solid #dcc08a;border-radius:20px;background:#fbeecb;color:#6b4a17;font-size:.75rem;font-weight:700}
+.daily-sky{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:40px;padding:40px 52px;border-color:#5d3f78;background:radial-gradient(ellipse at 82% 20%,#7a4d98,transparent 60%),linear-gradient(120deg,#2a1840,#442a5c)}
+html[data-theme="dark"] .daily-sky{border-color:#5d3f78;background:radial-gradient(ellipse at 82% 20%,#6c4388,transparent 60%),linear-gradient(120deg,#22132f,#3a2350)}
+.daily-sky .eyebrow,html[data-theme="dark"] .daily-sky .eyebrow{color:#e6cd97}
+.daily-sky h3{color:#fff6ed}
+.daily-sky .daily-lead{color:#e2d3ec}
+.daily-sky .room-list li,html[data-theme="dark"] .daily-sky .room-list li{border:1px solid #e6cd9759;background:#ffffff14;color:#f6e9d0}
+.sky-art{display:flex;align-items:center;justify-content:center;gap:34px}
+.sky-sign{flex:1 1 0;min-width:0;max-width:270px;height:auto}
+.sky-sign path{fill:none;stroke:#e6cd97;stroke-width:.7;stroke-linejoin:round;opacity:.75}
+.sky-sign circle{fill:#fff3d6}
+.sky-art img{flex:0 1 auto;width:170px;min-width:0;height:auto;border-radius:50%;box-shadow:0 0 50px #d9c0f059}
+html[data-theme="dark"] .luna{border-color:#43335a;background:#17101f}
+html[data-theme="dark"] .luna-name>span{border-color:#7d6a4c;background:#3b2f22;color:#ecd6a6}
+@media(max-width:980px){
+ .deck-row{gap:14px}
+ .daily-sky{gap:26px;padding:34px 32px}
+ .sky-art{flex-direction:column;gap:20px}
+ .sky-art img{width:130px}
+ .sky-sign{flex:none;width:100%;max-width:230px}
+}
+@media(max-width:760px){
+ .deck{padding-bottom:62px}
+ .deck-row{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;padding-bottom:4px}
+ .deck-row li:nth-child(even),.deck-row li:hover,.deck-row li:nth-child(even):hover{transform:none}
+ .daily-sky{grid-template-columns:minmax(0,1fr);padding:28px 22px}
+ .sky-art{flex-direction:row}
+ .sky-sign{flex:1 1 0;width:auto}
+ .sky-art img{width:110px}
+ .daily-card-art .deck-card{top:10px;left:0;width:84px}
+ .daily-card-art .deck-card+.deck-card{left:18px}
+}
+@media(max-width:380px){
+ .daily-card-art .deck-card{width:66px}
+ .daily-card-art .deck-card+.deck-card{left:14px}
+}
+@media(prefers-reduced-motion:reduce){.deck-row li{transition:none}}
