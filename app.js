@@ -1,4 +1,4 @@
-const artwork = {"coffee": {"large": "/assets/coffee-1000.webp", "small": "/assets/coffee-600.webp"}, "tarot": {"large": "/assets/tarot-1000.webp", "small": "/assets/tarot-600.webp"}, "katina": {"large": "/assets/katina-1000.webp", "small": "/assets/katina-600.webp"}, "dream": {"large": "/assets/dream-1000.webp", "small": "/assets/dream-600.webp"}};
+const artwork = {"coffee": {"large": "/assets/coffee-1000.webp", "small": "/assets/coffee-600.webp"}, "tarot": {"large": "/assets/tarot-1000.webp", "small": "/assets/tarot-600.webp"}, "katina": {"large": "/assets/katina-gul-1000.webp", "small": "/assets/katina-gul-600.webp"}, "dream": {"large": "/assets/dream-1000.webp", "small": "/assets/dream-600.webp"}};
 
 /* In a right-to-left language the next tab is on the left. */
 const forwardKey = () => document.documentElement.dir === 'rtl' ? 'ArrowLeft' : 'ArrowRight';
