@@ -129,8 +129,8 @@
       "faqWheelA": "ऐप में आप दिन में एक बार चक्र मुफ़्त घुमा सकते हैं। हर ऐसा दिन आपके सिलसिले में जुड़ता है और सात दिनों तक अतिरिक्त क्रेडिट देता है। चक्र घुमाने का मौका बेचा नहीं जाता और जीते हुए क्रेडिट केवल Hocus Pocus में इस्तेमाल होते हैं।"
     },
     "es": {
-      "pageTitle": "Hocus Pocus | un mundo nuevo se abre para ti",
-      "metaDescription": "Encuentra otra mirada con lecturas de café, tarot, Katina y sueños. Descubre el mundo de Hocus Pocus.",
+      "pageTitle": "Lectura del café, tarot y sueños | Hocus Pocus",
+      "metaDescription": "Lectura del café, tarot, Katina e interpretación de los sueños en una sola app. Envía una foto de tu taza, elige una carta o cuenta tu sueño. En Hocus Pocus tienes una lectura gratis cada día.",
       "navLabel": "Menú principal",
       "navExplore": "Experiencias",
       "navFaq": "Tus preguntas",
@@ -344,8 +344,8 @@
       "faqWheelA": "En la app puedes girar la rueda gratis una vez al día. Cada día que giras suma a tu racha y da créditos extra durante siete días. Los giros no se venden y los créditos que ganas solo se usan en Hocus Pocus."
     },
     "pt": {
-      "pageTitle": "Hocus Pocus | um novo mundo se abre para você",
-      "metaDescription": "Encontre um novo olhar com leituras de café, tarô, Katina e sonhos. Conheça o mundo de Hocus Pocus.",
+      "pageTitle": "Leitura da borra de café, tarô e sonhos | Hocus Pocus",
+      "metaDescription": "Leitura da borra de café, tarô, Katina e interpretação dos sonhos em um só app. Envie uma foto da sua xícara, escolha uma carta ou conte seu sonho. No Hocus Pocus você tem uma leitura grátis por dia.",
       "navLabel": "Menu principal",
       "navExplore": "Experiências",
       "navFaq": "Suas perguntas",
@@ -559,8 +559,8 @@
       "faqWheelA": "No app, você gira a roda grátis uma vez por dia. Cada dia em que você gira conta para a sua sequência e rende créditos extras ao longo de sete dias. Os giros não são vendidos, e os créditos ganhos só valem no Hocus Pocus."
     },
     "de": {
-      "pageTitle": "Hocus Pocus | eine neue Welt öffnet sich dir",
-      "metaDescription": "Finde einen neuen Blickwinkel mit Deutungen zu Kaffeesatz, Tarot, Katina und Träumen. Entdecke die Welt von Hocus Pocus.",
+      "pageTitle": "Kaffeesatzlesen, Tarot und Traumdeutung | Hocus Pocus",
+      "metaDescription": "Kaffeesatzlesen, Tarot, Katina und Traumdeutung in einer App. Schick ein Foto deiner Tasse, wähle eine Karte oder erzähle deinen Traum. Bei Hocus Pocus ist jeden Tag eine Deutung kostenlos.",
       "navLabel": "Hauptmenü",
       "navExplore": "Erlebnisse",
       "navFaq": "Deine Fragen",
@@ -774,8 +774,8 @@
       "faqWheelA": "In der App drehst du das Rad einmal am Tag gratis. Jeder Tag, an dem du drehst, zählt für deine Serie und bringt sieben Tage lang zusätzliche Credits. Drehungen werden nicht verkauft, und gewonnene Credits gelten nur in Hocus Pocus."
     },
     "fr": {
-      "pageTitle": "Hocus Pocus | un nouveau monde s’ouvre à toi",
-      "metaDescription": "Trouve un nouveau regard grâce aux lectures du café, du tarot, de Katina et des rêves. Découvre l’univers de Hocus Pocus.",
+      "pageTitle": "Marc de café, tarot et rêves | Hocus Pocus",
+      "metaDescription": "Lecture du marc de café, tarot, Katina et interprétation des rêves dans une seule app. Envoie une photo de ta tasse, choisis une carte ou raconte ton rêve. Hocus Pocus t’offre une lecture gratuite chaque jour.",
       "navLabel": "Menu principal",
       "navExplore": "Expériences",
       "navFaq": "Tes questions",
@@ -989,8 +989,8 @@
       "faqWheelA": "Dans l’app, tu tournes la roue gratuitement une fois par jour. Chaque jour où tu tournes compte pour ta série et rapporte des crédits en plus pendant sept jours. Les tours ne sont pas vendus, et les crédits gagnés ne servent que dans Hocus Pocus."
     },
     "ar": {
-      "pageTitle": "Hocus Pocus | عالم جديد ينفتح لك",
-      "metaDescription": "اكتشف نظرة جديدة مع قراءات فنجان القهوة والتاروت وكاتينا والأحلام. تعرّف على عالم Hocus Pocus.",
+      "pageTitle": "قراءة الفنجان والتاروت وتفسير الأحلام | Hocus Pocus",
+      "metaDescription": "قراءة الفنجان والتاروت وكاتينا وتفسير الأحلام في تطبيق واحد. أرسل صورة فنجانك أو اختر بطاقة أو احكِ حلمك. في Hocus Pocus لك قراءة مجانية كل يوم.",
       "navLabel": "القائمة الرئيسية",
       "navExplore": "التجارب",
       "navFaq": "أسئلتك",
@@ -1204,8 +1204,8 @@
       "faqWheelA": "يمكنك إدارة العجلة في التطبيق مرة واحدة يوميًا مجانًا. كل يوم تديرها فيه يُحسب في سلسلتك ويمنحك رصيدًا إضافيًا على مدى سبعة أيام. لا تُباع محاولات الإدارة، والرصيد الذي تكسبه يُستخدم في Hocus Pocus فقط."
     },
     "id": {
-      "pageTitle": "Hocus Pocus | dunia baru terbuka untukmu",
-      "metaDescription": "Temukan sudut pandang baru lewat bacaan kopi, tarot, Katina, dan mimpi. Jelajahi dunia Hocus Pocus.",
+      "pageTitle": "Baca Ampas Kopi, Tarot dan Arti Mimpi | Hocus Pocus",
+      "metaDescription": "Baca ampas kopi, tarot, Katina, dan arti mimpi dalam satu aplikasi. Kirim foto cangkirmu, pilih kartu, atau ceritakan mimpimu. Di Hocus Pocus ada satu bacaan gratis setiap hari.",
       "navLabel": "Menu utama",
       "navExplore": "Pengalaman",
       "navFaq": "Pertanyaanmu",

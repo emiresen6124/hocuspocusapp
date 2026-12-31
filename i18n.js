@@ -1,8 +1,8 @@
 /* Hocus Pocus: complete Turkish, English and Hindi copy. */
 window.HOCUS_I18N = {
   "tr": {
-    "pageTitle": "Hocus Pocus | Kendine açılan yeni bir dünya",
-    "metaDescription": "Kahve, Tarot, Katina ve rüya yorumlarıyla kendine yeni bir bakış açısı. Hocus Pocus dünyasını keşfet.",
+    "pageTitle": "Kahve Falı, Tarot, Katina ve Rüya Yorumu | Hocus Pocus",
+    "metaDescription": "Kahve falı, Tarot, Katina ve rüya yorumu tek uygulamada. Fincanının fotoğrafını gönder, kartını seç ya da rüyanı anlat. Hocus Pocus’ta her gün ücretsiz bir hakkın var.",
     "navExplore": "Deneyimler",
     "navAbout": "Hakkında",
     "navFaq": "Merak edilenler",
@@ -154,8 +154,8 @@ window.HOCUS_I18N = {
     "storePosterDream": "Hocus Pocus rüya deneyimi için resmî tanıtım görseli"
   },
   "en": {
-    "pageTitle": "Hocus Pocus | A new world opens to you",
-    "metaDescription": "Find a fresh perspective through coffee cup, Tarot, Katina and dream interpretations. Explore the world of Hocus Pocus.",
+    "pageTitle": "Coffee Cup Reading, Tarot & Dream Meanings | Hocus Pocus",
+    "metaDescription": "Coffee cup reading, Tarot, Katina and dream interpretation in one app. Send a photo of your cup, pick a card or tell your dream. Hocus Pocus gives you a free reading every day.",
     "navExplore": "Experiences",
     "navAbout": "About",
     "navFaq": "Your questions",
@@ -307,8 +307,8 @@ window.HOCUS_I18N = {
     "storePosterDream": "Official promotional image for the Hocus Pocus dream experience"
   },
   "hi": {
-    "pageTitle": "Hocus Pocus | खुद से जुड़ने की एक नई दुनिया",
-    "metaDescription": "कॉफ़ी कप, टैरो, कैटिना और सपनों की व्याख्याओं से खुद को एक नए नज़रिए से देखें। Hocus Pocus की दुनिया को जानें।",
+    "pageTitle": "कॉफ़ी कप रीडिंग, टैरो और सपनों का अर्थ | Hocus Pocus",
+    "metaDescription": "कॉफ़ी कप रीडिंग, टैरो, कैटिना और सपनों की व्याख्या एक ही ऐप में। अपने कप की फ़ोटो भेजें, कार्ड चुनें या अपना सपना बताएँ। Hocus Pocus में हर दिन एक मुफ़्त रीडिंग।",
     "navExplore": "अनुभव",
     "navAbout": "हमारे बारे में",
     "navFaq": "आपके सवाल",
