@@ -10,6 +10,7 @@
     if (!article) return;
     document.title = article.dataset.title;
     document.querySelector('meta[name="description"]').content = article.dataset.description;
+    document.querySelector('.back-link').href = menu.home(language);
     document.querySelector('.legal-nav').setAttribute('aria-label', article.dataset.legal);
   }
 

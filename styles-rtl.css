@@ -1214,3 +1214,11 @@ html[data-theme="dark"] .room-list li{background:#3a2a4e;color:#e7d6f3}
  .daily-panel h3{font-size:1.85rem}
  .streak-days b{width:54px;height:54px;font-size:.9375rem}
 }
+
+/* Offer of the visitor's own language on the Turkish home page. Same in both directions. */
+.language-offer{position:fixed;z-index:60;bottom:18px;inset-inline:0;margin-inline:auto;width:max-content;max-width:calc(100% - 28px);display:flex;align-items:center;gap:6px;padding:6px;border-radius:16px;background:#54306a;color:#fff;box-shadow:0 14px 36px #2c154055;font-family:var(--sans)}
+.language-offer a{padding:10px 14px;font-size:.9375rem;font-weight:600;line-height:1.4}
+.language-offer a:hover{text-decoration:underline}
+.language-offer button{width:44px;height:44px;border:0;border-radius:12px;background:#ffffff1f;color:#fff;font-size:1.35rem;line-height:1}
+.language-offer button:hover{background:#ffffff38}
+.dock-visible .language-offer{display:none}

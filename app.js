@@ -1,4 +1,4 @@
-const artwork = {"coffee": {"large": "assets/coffee-1000.webp", "small": "assets/coffee-600.webp"}, "tarot": {"large": "assets/tarot-1000.webp", "small": "assets/tarot-600.webp"}, "katina": {"large": "assets/katina-1000.webp", "small": "assets/katina-600.webp"}, "dream": {"large": "assets/dream-1000.webp", "small": "assets/dream-600.webp"}};
+const artwork = {"coffee": {"large": "/assets/coffee-1000.webp", "small": "/assets/coffee-600.webp"}, "tarot": {"large": "/assets/tarot-1000.webp", "small": "/assets/tarot-600.webp"}, "katina": {"large": "/assets/katina-1000.webp", "small": "/assets/katina-600.webp"}, "dream": {"large": "/assets/dream-1000.webp", "small": "/assets/dream-600.webp"}};
 
 /* In a right-to-left language the next tab is on the left. */
 const forwardKey = () => document.documentElement.dir === 'rtl' ? 'ArrowLeft' : 'ArrowRight';
@@ -218,7 +218,10 @@ const backwardKey = () => document.documentElement.dir === 'rtl' ? 'ArrowRight' 
     spin.onfinish = spin.oncancel = () => { wheelSpin.disabled = false; };
   });
 
-  document.addEventListener('hocus:language', event => setLanguage(event.detail));
+  /* Every language has its own address, so that search engines can show each one. */
+  document.addEventListener('hocus:language', event => {
+    if (event.detail !== language) location.assign(languageMenu.home(event.detail));
+  });
   document.querySelector('.language-button').addEventListener('click', () => {
     if (menuButton.getAttribute('aria-expanded') === 'true') setMenu(false);
   });
@@ -291,9 +294,10 @@ const backwardKey = () => document.documentElement.dir === 'rtl' ? 'ArrowRight' 
     }
   });
 
-  const start = languageMenu.preferred();
-  setLanguage(start.language);
-  if (start.fromAddress) languageMenu.save(start.language);
+  setLanguage(document.documentElement.lang);
+  const asked = languageMenu.preferred();
+  if (asked.fromAddress) languageMenu.save(asked.language);
+  else if (language === 'tr') languageMenu.suggest(asked.language);
   scheduleScrollUpdate();
 })();
 

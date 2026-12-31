@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://hocuspocusapp.com/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://hocuspocusapp.com/</loc></url>
+  <url><loc>https://hocuspocusapp.com/en/</loc></url>
+  <url><loc>https://hocuspocusapp.com/ar/</loc></url>
+  <url><loc>https://hocuspocusapp.com/hi/</loc></url>
+  <url><loc>https://hocuspocusapp.com/es/</loc></url>
+  <url><loc>https://hocuspocusapp.com/pt/</loc></url>
+  <url><loc>https://hocuspocusapp.com/de/</loc></url>
+  <url><loc>https://hocuspocusapp.com/fr/</loc></url>
+  <url><loc>https://hocuspocusapp.com/id/</loc></url>
   <url><loc>https://hocuspocusapp.com/terms.html</loc></url>
   <url><loc>https://hocuspocusapp.com/privacy.html</loc></url>
   <url><loc>https://hocuspocusapp.com/cookies.html</loc></url>

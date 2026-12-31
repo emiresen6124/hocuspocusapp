@@ -10,6 +10,11 @@ window.HOCUS_LANGUAGE = (() => {
     tr: 'Dil seçimi', en: 'Choose your language', ar: 'اختر لغتك', hi: 'अपनी भाषा चुनें', es: 'Elige tu idioma',
     pt: 'Escolha seu idioma', de: 'Sprache wählen', fr: 'Choisir la langue', id: 'Pilih bahasamu'
   };
+  const offers = {
+    en: 'View this site in English', ar: 'عرض الموقع بالعربية', hi: 'यह साइट हिन्दी में देखें', es: 'Ver el sitio en español',
+    pt: 'Ver o site em português', de: 'Website auf Deutsch ansehen', fr: 'Voir le site en français', id: 'Lihat situs dalam Bahasa Indonesia'
+  };
+  const closes = {en: 'Close', ar: 'إغلاق', hi: 'बंद करें', es: 'Cerrar', pt: 'Fechar', de: 'Schließen', fr: 'Fermer', id: 'Tutup'};
   const codes = Object.keys(names);
   let current = 'en';
   let wrap;
@@ -23,6 +28,29 @@ window.HOCUS_LANGUAGE = (() => {
     const query = new URLSearchParams(location.search).get('lang');
     const language = [query, saved, navigator.language.split('-')[0], 'en'].find(value => codes.includes(value));
     return {language, fromAddress: language === query};
+  }
+
+  /* The home page of a language: Turkish is at the root, the others have their own folder. */
+  function home(language) { return language === 'tr' ? '/' : '/' + language + '/'; }
+
+  /* On the Turkish home page: offers the visitor's own language, without sending anyone away. */
+  function suggest(language) {
+    if (language === 'tr' || !codes.includes(language)) return;
+    const offer = document.createElement('aside');
+    offer.className = 'language-offer';
+    offer.lang = language;
+    offer.dir = language === 'ar' ? 'rtl' : 'ltr';
+    const link = document.createElement('a');
+    link.href = home(language);
+    link.textContent = offers[language];
+    link.addEventListener('click', () => save(language));
+    const dismiss = document.createElement('button');
+    dismiss.type = 'button';
+    dismiss.setAttribute('aria-label', closes[language]);
+    dismiss.textContent = '×';
+    dismiss.addEventListener('click', () => { save('tr'); offer.remove(); });
+    offer.append(link, dismiss);
+    document.body.append(offer);
   }
 
   function save(language) {
@@ -140,5 +168,5 @@ window.HOCUS_LANGUAGE = (() => {
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', build);
   else build();
-  return {preferred, save, show};
+  return {preferred, save, show, home, suggest};
 })();
